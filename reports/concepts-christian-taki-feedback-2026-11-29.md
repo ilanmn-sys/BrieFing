@@ -59,7 +59,7 @@ Profile data:
 
 **Notes:**
 1. **Hook (most important).** Line 1 opens with "monday.com just invited me to their Elevate event". On his profile, brand- and event-led openers are his weakest posts. Lead with the result, in his resource style, and move Elevate to line 2 as the origin story. For example: "I built an AI agent that went through my inbox and found every company I forgot to follow up with."
-2. **Accuracy.** "Build my own AI agent together with the CTO of monday" is not accurate. The workshop was run by the monday.com product team (Shir Yarkoni and Simon Shubbar). Daniel Lereya opened with a Q&A. Suggest: "with the monday.com team".
+2. **Accuracy.** Daniel Lereya's title is CPTO, not CTO (Ilan, 29.11). He opened the workshop; Shir Yarkoni and Simon Shubbar ran the hands-on build. "Built my own AI agent together with the CTO" overstates it. Suggest: "...where monday.com's CPTO kicked off a workshop and I built my own AI agent."
 3. **Brand spelling.** "Monday.com" (capital M) appears in lines 1 and 3. It must be "monday.com" on screen and in the caption.
 4. **Name the product once.** Say "a monday agent" or "monday agents" once (guide section 06), not only "AI agent".
 5. **Line 2** ("every big company is trying to figure out AI agents"): fine, but it is the slowest line. Cut it or merge it into line 3 to keep the build on screen sooner.
@@ -83,7 +83,7 @@ Profile data:
 2. **Focus.** Make one agent the hero. His workshop-inquiry example (email arrives, agent drafts a reply in his voice, logs it in his CRM board, waits for his approval) is the best part of the script and should be the demo, on screen, end to end.
    - MCP: one line, as a bonus.
    - Vibe and the library tour: cut them or keep them to one line.
-3. **Ready-made agent names.** "A daily briefer, a chief of staff, a project planner, an executive assistant." Only the project planner matches the guide's examples (project plan, overdue tasks, risks, weekly report, triage, drafting, invoices). Confirm with the product team that the others exist under these names, or swap them for the guide's examples.
+3. **Agent names.** "A daily briefer, a chief of staff, a project planner, an executive assistant" are fine: they are names he gives the agents he builds (Ilan, 29.11). Just make sure the script says he built them, not that they are ready-made in the library.
 4. **Wording.**
    - "Monday.com" must become "monday.com" (lowercase m).
    - "AI workforce" is fine in his voice, but keep it on teammates taking the busywork. Never "replaces your team".
@@ -102,7 +102,7 @@ Christian (Video 1):
 - Love it, approved with small edits.
 - The agent finding forgotten partners and drafting outreach, with nothing sent without his OK, is exactly the story we want.
 - Could he open with the result instead of the event? Something like "I built an AI agent that went through my inbox and found every company I forgot to follow up with", with Elevate as the second line. His result-first posts perform much better than the event/brand openers.
-- Please change "together with the CTO of monday" to "with the monday.com team". Our product team ran the workshop.
+- Small accuracy fix: Daniel is our CPTO (not CTO), and he kicked off the workshop rather than building with each creator. Something like "...where monday.com's CPTO kicked off a workshop and I built my own AI agent" works.
 - monday.com with a lowercase m everywhere, on screen and in the caption, and "monday agent" said once.
 - Please use his tracking link in the DMs for "Comment AGENT": https://monday.com?utm_medium=influencers&utm_source=elevate&utm_campaign=multi-multi-event-london-christian
 - Paid partnership label on, and the screen recording of the real build (Gmail connect, drafts) as he did it.
@@ -111,7 +111,7 @@ Taki:
 - Could we make it about one agent rather than four features? His workshop-inquiry example is the strongest part of the script: email comes in, the agent drafts the reply in his voice, logs it in his CRM board, and he just approves. That should be the on-screen demo, start to finish.
 - MCP with Claude or ChatGPT can stay as a one-line bonus, since it fits his audience well. Vibe and the agent library can be cut or kept to a line.
 - A hook in his own format would land better than "I was at the conference", e.g. "I built an AI chief of staff inside my work platform".
-- Please check the ready-made agent names against what he actually sees in the product (project planner yes; daily briefer, chief of staff and executive assistant need confirming), or use examples like chasing overdue tasks, flagging risks or the weekly report.
+- The agent names (daily briefer, chief of staff and so on) are great as agents he builds himself. Let's just frame them as his builds rather than a ready-made library.
 - monday.com with a lowercase m, and his tracking link in the DMs: https://monday.com?utm_medium=influencers&utm_source=elevate&utm_campaign=multi-multi-event-multi-taki
 - Paid partnership label on, and a screen recording of the real build.
 
