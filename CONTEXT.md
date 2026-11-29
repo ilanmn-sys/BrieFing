@@ -235,3 +235,4 @@ Parked 15.11 (Ilan: "let's put a pin in it"): (1) run the routines in their own 
   - Kierra Mcmillian = monday employee (LinkedIn), tracked as "Guest creator" per Ilan. Lauren Vriens followers: CRM 267K vs Bright Data LinkedIn 17K — unresolved.
   - Christian fee confirmed $10,000 (Margo 17.11). Moddy $11,450 (CB sheet). Amichai/Hila/Mor/Eilon: flights+hotel only, no content fee.
   - Vibe app auto-publishes (auto_promote on) — every vibe_update goes live.
+- 29.11: Elevate Creator Report artifact (permanent daily report page, db-backed): https://claude.ai/artifact/84T3F3mhSaV5b8Pct1B6DH ; page source scratchpad/elevate-content/report.html; data doc report/latest written via ArtifactData by the daily UTM run (snapshot from scripts/build-report-snapshot.py). Pending: seed + add publish step to UTM trigger.
