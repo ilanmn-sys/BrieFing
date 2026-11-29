@@ -306,6 +306,24 @@
    "time_utc": "2026-11-27T15:29:29Z",
    "post_type": "INSTAGRAM_STORY_MENTION",
    "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:996875233054988/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjY1NDA2OTA5OTYyNTIzMjE4MzQ1MDIwMTQ4OTQwODAZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igmm:18094839092222385",
+   "creator": "Amichai Sheqel",
+   "handle": "amichai.ai",
+   "platform": "instagram",
+   "time_utc": "2026-11-29T09:36:36Z",
+   "post_type": "INSTAGRAM_MEDIA_CAPTION_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/igpr:amichai.ai/thread/6667348/igmm:18094839092222385/?gid=1774155"
+  },
+  {
+   "id": "igmm:18655353475023139",
+   "creator": "Amichai Sheqel",
+   "handle": "amichai.ai",
+   "platform": "instagram",
+   "time_utc": "2026-11-29T09:44:20Z",
+   "post_type": "INSTAGRAM_MEDIA_CAPTION_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/igpr:amichai.ai/thread/6667348/igmm:18655353475023139/?gid=1774155"
   }
  ]
 }
