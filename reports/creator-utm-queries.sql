@@ -238,3 +238,67 @@ WHERE record_source = 'signup_flow'
   AND LOWER(visit_campaign_name) LIKE 'multi-multi-event-london-%'
 GROUP BY 1, 2
 ORDER BY 2, 1;
+
+
+-- -----------------------------------------------------------------------------
+-- Q6. Daily visits + signups per creator UTM (all creators) -> feeds scripts/post-impact.py
+--     Output columns: creator, day, visits, signups  (days with no visits are absent;
+--     the script treats missing days as 0). Save the result as CSV and pipe it in:
+--       python3 scripts/post-impact.py --q6 q6.csv
+--     Same bot filter and utm_list approach as Q1; window = creator's event start -> today.
+-- -----------------------------------------------------------------------------
+WITH params AS (
+    SELECT CURRENT_DATE() AS end_date            -- visits table lags ~1 day
+),
+events (event, start_date) AS (
+    SELECT * FROM VALUES ('nyc', '2026-10-27'::DATE), ('london', '2026-11-23'::DATE)
+),
+utm_list (event, creator, creator_group, utm_source, utm_campaign) AS (
+    SELECT * FROM VALUES
+      ('nyc',    'Soojin', 'Creator Buzz', 'elevate', 'multi-multi-event-multi-soojin'),
+      ('nyc',    'Audrey', 'Creator Buzz', 'elevate', 'multi-multi-event-multi-audrey'),
+      ('nyc',    'Aria', 'Creator Buzz', 'elevate', 'multi-multi-event-multi-aria'),
+      ('nyc',    'Maitri', 'Creator Buzz', 'elevate', 'multi-multi-event-multi-maitri'),
+      ('nyc',    'Alexis', 'Creator Buzz', 'elevate', 'multi-multi-event-multi-alexis'),
+      ('nyc',    'Natasha', 'Creator Buzz', 'elevate', 'multi-multi-event-multi-natasha'),
+      ('nyc',    'Danielle', 'Creator Buzz', 'elevate', 'multi-multi-event-multi-daniellefarage'),
+      ('nyc',    'Fiona', 'Creator Buzz', 'elevate', 'multi-multi-event-multi-fifbuilds'),
+      ('nyc',    'Max Talks Tech', 'Creator Buzz', 'elevate', 'multi-multi-event-multi-maxtalkstech'),
+      ('nyc',    'Mariana (Mar) Antaya', 'Narrative', 'elevate', 'multi-multi-event-multi-mariana'),
+      ('nyc',    'Kayvon', 'Narrative', 'elevate', 'multi-multi-event-multi-kayvon'),
+      ('nyc',    'Sajjaad', 'Narrative', 'elevate', 'multi-multi-event-multi-sajjaad'),
+      ('nyc',    'Taki', 'Narrative', 'elevate', 'multi-multi-event-multi-taki'),
+      ('nyc',    'Naya', 'Narrative', 'elevate', 'multi-multi-event-multi-naya'),
+      ('nyc',    'Mor Nissim', 'Israeli creator', 'elevate', 'multi-multi-event-multi-mor'),
+      ('nyc',    'Eilon (Ayalon) Gruper', 'Israeli creator', 'elevate', 'multi-multi-event-multi-eilon'),
+      ('nyc',    'Lauren Vriens', 'Speaker', 'elevate', 'multi-multi-event-multi-laurenvriens'),
+      ('nyc',    'Jean Kang', 'Speaker', 'elevate', 'multi-multi-event-multi-jeankang'),
+      ('nyc',    'Jade Bonacolta', 'Speaker', 'elevate', 'multi-multi-event-multi-jadebonacolta'),
+      ('nyc',    'Hilary Gridley', 'Speaker', 'elevate', 'multi-multi-event-multi-hilarygridley'),
+      ('london', 'Charlie Hills', 'Creator Buzz', 'elevate', 'multi-multi-event-london-charlie'),
+      ('london', 'Lara Acosta', 'Creator Buzz', 'elevate', 'multi-multi-event-london-lara'),
+      ('london', 'Moddy', 'Creator Buzz', 'elevate', 'multi-multi-event-london-moddy'),
+      ('london', 'Beatrice Vladut', 'Creator Buzz', 'elevate', 'multi-multi-event-london-beatrice'),
+      ('london', 'Agi', 'Creator Buzz', 'elevate', 'multi-multi-event-london-agi'),
+      ('london', 'Tunde Alao', 'Creator Buzz', 'elevate', 'multi-multi-event-london-tunde'),
+      ('london', 'Hila Naor', 'Scherf', 'elevate', 'multi-multi-event-london-hila'),
+      ('london', 'Amichai Sheqel', 'Scherf', 'elevate', 'multi-multi-event-london-amichai'),
+      ('london', 'Christian Zimmer', 'Narrative', 'elevate', 'multi-multi-event-london-christian'),
+      ('london', 'Zain Ul Abedeen', 'Narrative', 'elevate', 'multi-multi-event-london-zain')
+)
+SELECT
+    u.creator,
+    f.day,
+    COUNT(DISTINCT f.visit_id)                                          AS visits,
+    COUNT(DISTINCT IFF(f.is_hard_signup = 1, f.pulse_account_id, NULL)) AS signups
+FROM utm_list u
+JOIN events e ON e.event = u.event
+JOIN bigbrain.l3.fact_tof_visits_daily f
+  ON LOWER(f.visit_marketing_source) = u.utm_source
+ AND LOWER(f.visit_campaign_name)    = u.utm_campaign
+CROSS JOIN params p
+WHERE f.record_source = 'signup_flow'
+  AND f.day BETWEEN e.start_date AND p.end_date
+  AND COALESCE(f.is_bot_or_demo, 0) = 0
+GROUP BY u.creator, f.day
+ORDER BY u.creator, f.day;

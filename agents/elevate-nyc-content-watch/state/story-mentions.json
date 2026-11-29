@@ -1,0 +1,311 @@
+{
+ "note": "Append-only log of @mondaydotcom story/post mentions by tracked creators, from Sprout (scripts/sprout-mentions.py). Dedup key = id (Sprout guid). Story media is not exposed by Sprout.",
+ "mentions": [
+  {
+   "id": "igmm:18198672013401091",
+   "creator": "Sajjaad Khader",
+   "handle": "sajjaad.khader",
+   "platform": "instagram",
+   "time_utc": "2026-11-23T23:42:31Z",
+   "post_type": "INSTAGRAM_MEDIA_CAPTION_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/igpr:sajjaad.khader/thread/6667348/igmm:18198672013401091/?gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjEyMjE2NzgzODc2MzU2MzY4MzMwODYwMTM5NjQyODgZD",
+   "creator": "Hila Naor",
+   "handle": "hila.naor_",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T07:23:44Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:996875233054988/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjEyMjE2NzgzODc2MzU2MzY4MzMwODYwMTM5NjQyODgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjEyMjU4NjU4NjkwMjUzNzgwMDY5NDcwNDI2ODkwMjQZD",
+   "creator": "Hila Naor",
+   "handle": "hila.naor_",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T07:27:31Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:996875233054988/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjEyMjU4NjU4NjkwMjUzNzgwMDY5NDcwNDI2ODkwMjQZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjIyNTkyNTkwNzIzMDE3NDk6MzMxMjEzOTY4Mjk1Mjk3NTU4MDE2MTcxNDkxNzUyNjczMjgZD",
+   "creator": "Agi (The London Founder)",
+   "handle": "thelondonfounder",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T10:01:59Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1465271385734762/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjIyNTkyNTkwNzIzMDE3NDk6MzMxMjEzOTY4Mjk1Mjk3NTU4MDE2MTcxNDkxNzUyNjczMjgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjYzOTQzMTEyOTI2MTI6MzMxMjE0MTE1NjIyODAzMTIyNjA3MzUwNzA2OTI3MDQyNTYZD",
+   "creator": "Christian Zimmer",
+   "handle": "chrispathway",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T10:15:18Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1642482307602459/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjYzOTQzMTEyOTI2MTI6MzMxMjE0MTE1NjIyODAzMTIyNjA3MzUwNzA2OTI3MDQyNTYZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjE0NTkyNDEzMTUwNjQxNDA1ODc2MjE2MzA4Njk1MDQZD",
+   "creator": "Hila Naor",
+   "handle": "hila.naor_",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T10:58:23Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:996875233054988/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjE0NTkyNDEzMTUwNjQxNDA1ODc2MjE2MzA4Njk1MDQZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjE1ODk1NzMxOTE4NzI3NDMxMjE4NzAxMTQ1MjEwODgZD",
+   "creator": "Hila Naor",
+   "handle": "hila.naor_",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T12:56:08Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:996875233054988/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjE1ODk1NzMxOTE4NzI3NDMxMjE4NzAxMTQ1MjEwODgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE2MjY3MTAwNjQ2MDkwMzAwNjE5MjM3Mjg2MjE1NjgZD",
+   "creator": "Beatrice Vladut",
+   "handle": "beavladut",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T13:29:41Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1005574001989921/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE2MjY3MTAwNjQ2MDkwMzAwNjE5MjM3Mjg2MjE1NjgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk2MTU3NjY5MDg2NDg2OTI6MzMxMjE2Mjc2NDUxMjMyNDA4MzEwOTE4MjI2MDk1NjM2NDgZD",
+   "creator": "Charlie Hills",
+   "handle": "charliehills",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T13:30:32Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1000237895938719/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk2MTU3NjY5MDg2NDg2OTI6MzMxMjE2Mjc2NDUxMjMyNDA4MzEwOTE4MjI2MDk1NjM2NDgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjE2Mjk0MzMyMDk5OTE4MDY0MjE4NjgzNTI2MzQ4ODAZD",
+   "creator": "Hila Naor",
+   "handle": "hila.naor_",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T13:32:09Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:996875233054988/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjE2Mjk0MzMyMDk5OTE4MDY0MjE4NjgzNTI2MzQ4ODAZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE2MzA2NTEyMDMxMjQwMDMwNDIyMzYwNjAxMzk1MjAZD",
+   "creator": "Beatrice Vladut",
+   "handle": "beavladut",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T13:33:15Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1005574001989921/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE2MzA2NTEyMDMxMjQwMDMwNDIyMzYwNjAxMzk1MjAZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE2Mzc2NjE3OTc4OTM5NTczNzI0NDU3NTYyMjc1ODQZD",
+   "creator": "Beatrice Vladut",
+   "handle": "beavladut",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T13:39:35Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1005574001989921/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE2Mzc2NjE3OTc4OTM5NTczNzI0NDU3NTYyMjc1ODQZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE3ODIwMDk2MzU0NzU5NjczODU5OTM4MDczOTY4NjQZD",
+   "creator": "Beatrice Vladut",
+   "handle": "beavladut",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T15:50:00Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1005574001989921/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE3ODIwMDk2MzU0NzU5NjczODU5OTM4MDczOTY4NjQZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE3ODUwNDQ1ODI2MzIwNDY3OTYzMzcxNjI3NDc5MDQZD",
+   "creator": "Beatrice Vladut",
+   "handle": "beavladut",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T15:52:45Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1005574001989921/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjY4ODQwNTEzMDAyMTU6MzMxMjE3ODUwNDQ1ODI2MzIwNDY3OTYzMzcxNjI3NDc5MDQZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjIyNTkyNTkwNzIzMDE3NDk6MzMxMjE4NTg0NjYyNzU1MDQ2MTMyMjYyNzk3NDY5Mjg2NDAZD",
+   "creator": "Agi (The London Founder)",
+   "handle": "thelondonfounder",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T16:59:05Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1465271385734762/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjIyNTkyNTkwNzIzMDE3NDk6MzMxMjE4NTg0NjYyNzU1MDQ2MTMyMjYyNzk3NDY5Mjg2NDAZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk2MzQyMDQ5NjM0NzQwMDY6MzMxMjE4OTIyNTgwMDg5OTI4NTIzMjE1NjA0NTc5MDQxMjgZD",
+   "creator": "Moddy Mankus",
+   "handle": "moddy.talks",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T17:29:37Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:2364404644349916/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk2MzQyMDQ5NjM0NzQwMDY6MzMxMjE4OTIyNTgwMDg5OTI4NTIzMjE1NjA0NTc5MDQxMjgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjE5NDU1NjI5OTE1NTY2NzY0MDAxMjk2MTAwODg0NDgZD",
+   "creator": "Amichai Sheqel",
+   "handle": "amichai.ai",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T18:17:46Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1830779214212701/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjE5NDU1NjI5OTE1NTY2NzY0MDAxMjk2MTAwODg0NDgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjE5NDY4NTM3Njc3MDExMjE2NDcwNjE0MzQ4OTIyODgZD",
+   "creator": "Amichai Sheqel",
+   "handle": "amichai.ai",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T18:18:56Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1830779214212701/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjE5NDY4NTM3Njc3MDExMjE2NDcwNjE0MzQ4OTIyODgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjYzOTQzMTEyOTI2MTI6MzMxMjE5NTc0NTg5MTAzNTA1MjMzNDU3NTE2NjIxMzMyNDgZD",
+   "creator": "Christian Zimmer",
+   "handle": "chrispathway",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T18:28:31Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1642482307602459/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMjYzOTQzMTEyOTI2MTI6MzMxMjE5NTc0NTg5MTAzNTA1MjMzNDU3NTE2NjIxMzMyNDgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjE5NjM2NTc0MzEwNjA1NDMyNzYxNTkwNjgwMTI1NDQZD",
+   "creator": "Amichai Sheqel",
+   "handle": "amichai.ai",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T18:34:07Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1830779214212701/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjE5NjM2NTc0MzEwNjA1NDMyNzYxNTkwNjgwMTI1NDQZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjE5Nzk0NDc2MTk5NTE5MzE4NzcxMzk4NTk2MzYyMjQZD",
+   "creator": "Amichai Sheqel",
+   "handle": "amichai.ai",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T18:48:23Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1830779214212701/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjE5Nzk0NDc2MTk5NTE5MzE4NzcxMzk4NTk2MzYyMjQZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAxMzc3NTUyNjUxMjk4NDE6MzMxMjE5OTc1ODk5MTQ3OTI0ODQ3NjU2NTc2MzA1MDcwMDgZD",
+   "creator": "Lara Acosta",
+   "handle": "laraacostar",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T19:04:47Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:2194570108079699/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAxMzc3NTUyNjUxMjk4NDE6MzMxMjE5OTc1ODk5MTQ3OTI0ODQ3NjU2NTc2MzA1MDcwMDgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAxMzc3NTUyNjUxMjk4NDE6MzMxMjIwMDcyOTI1MDMzNTY2NDkxMTYyMDcxNDA1NjkwODgZD",
+   "creator": "Lara Acosta",
+   "handle": "laraacostar",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T19:13:33Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:2194570108079699/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAxMzc3NTUyNjUxMjk4NDE6MzMxMjIwMDcyOTI1MDMzNTY2NDkxMTYyMDcxNDA1NjkwODgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjIwMTE5MzI1ODA0MDgzOTIyMTMwODE1NTEyNzM5ODQZD",
+   "creator": "Amichai Sheqel",
+   "handle": "amichai.ai",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T19:17:44Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1830779214212701/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4NjczMDAyNDkyNjE5NzU6MzMxMjIwMTE5MzI1ODA0MDgzOTIyMTMwODE1NTEyNzM5ODQZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAxMzc3NTUyNjUxMjk4NDE6MzMxMjIwMTU2MzQzOTQ5OTc4MjM1NTgxODIxNTYzNjk5MjAZD",
+   "creator": "Lara Acosta",
+   "handle": "laraacostar",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T19:21:05Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:2194570108079699/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAxMzc3NTUyNjUxMjk4NDE6MzMxMjIwMTU2MzQzOTQ5OTc4MjM1NTgxODIxNTYzNjk5MjAZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAxMzc3NTUyNjUxMjk4NDE6MzMxMjIwMTk0MDY1MTA5Nzc0NzAwMzc3NzQ2MDk0MTYxOTIZD",
+   "creator": "Lara Acosta",
+   "handle": "laraacostar",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T19:24:29Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:2194570108079699/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAxMzc3NTUyNjUxMjk4NDE6MzMxMjIwMTk0MDY1MTA5Nzc0NzAwMzc3NzQ2MDk0MTYxOTIZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjA1NzkxNDEwMzQwODEwMTY6MzMxMjIwNjM0MDc0MDkwNDg1NzAxNjU0Nzg2MjQ4NTQwMTYZD",
+   "creator": "Tunde Alao",
+   "handle": "itstundeanthony",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T20:04:15Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1875746806792133/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjA1NzkxNDEwMzQwODEwMTY6MzMxMjIwNjM0MDc0MDkwNDg1NzAxNjU0Nzg2MjQ4NTQwMTYZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjA1NzkxNDEwMzQwODEwMTY6MzMxMjIwNjM3ODcxODE3NDI2NzU3OTgyNzMwMDA3MzQ3MjAZD",
+   "creator": "Tunde Alao",
+   "handle": "itstundeanthony",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T20:04:35Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1875746806792133/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjA1NzkxNDEwMzQwODEwMTY6MzMxMjIwNjM3ODcxODE3NDI2NzU3OTgyNzMwMDA3MzQ3MjAZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjA1NzkxNDEwMzQwODEwMTY6MzMxMjIwNzE5Njg3MTk5MzI3OTQ2Njc0NzkzMzkxMDYzMDQZD",
+   "creator": "Tunde Alao",
+   "handle": "itstundeanthony",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T20:11:59Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1875746806792133/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjA1NzkxNDEwMzQwODEwMTY6MzMxMjIwNzE5Njg3MTk5MzI3OTQ2Njc0NzkzMzkxMDYzMDQZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk2MTU3NjY5MDg2NDg2OTI6MzMxMjIxMzk5MTkyNjE1ODQxODExNjgwNTQ0NzY5OTY2MDgZD",
+   "creator": "Charlie Hills",
+   "handle": "charliehills",
+   "platform": "instagram",
+   "time_utc": "2026-11-24T21:13:22Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1000237895938719/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk2MTU3NjY5MDg2NDg2OTI6MzMxMjIxMzk5MTkyNjE1ODQxODExNjgwNTQ0NzY5OTY2MDgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjM0MjY0MDAyMTcyMDAwOTM1NDAzMjk1NzA5NTkzNjAZD",
+   "creator": "Hila Naor",
+   "handle": "hila.naor_",
+   "platform": "instagram",
+   "time_utc": "2026-11-25T16:35:43Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:996875233054988/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjM0MjY0MDAyMTcyMDAwOTM1NDAzMjk1NzA5NTkzNjAZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjIyNTkyNTkwNzIzMDE3NDk6MzMxMjM5MjA4OTczMTY4NzkzMjE1MDc2OTYwNzU2MDM5NjgZD",
+   "creator": "Agi (The London Founder)",
+   "handle": "thelondonfounder",
+   "platform": "instagram",
+   "time_utc": "2026-11-26T00:02:29Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:1465271385734762/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjIyNTkyNTkwNzIzMDE3NDk6MzMxMjM5MjA4OTczMTY4NzkzMjE1MDc2OTYwNzU2MDM5NjgZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  },
+  {
+   "id": "igptag:18102662798432316",
+   "creator": "Danielle Farage",
+   "handle": "daniellefarage",
+   "platform": "instagram",
+   "time_utc": "2026-11-26T14:42:08Z",
+   "post_type": "INSTAGRAM_PHOTO_TAG",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/igpr:daniellefarage/thread/6667348/igptag:18102662798432316/?gid=1774155"
+  },
+  {
+   "id": "igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjY1NDA2OTA5OTYyNTIzMjE4MzQ1MDIwMTQ4OTQwODAZD",
+   "creator": "Hila Naor",
+   "handle": "hila.naor_",
+   "platform": "instagram",
+   "time_utc": "2026-11-27T15:29:29Z",
+   "post_type": "INSTAGRAM_STORY_MENTION",
+   "inbox_permalink": "https://app.sproutsocial.com/profile/instagram/ibpr:996875233054988/pmThread/6667348/igdmsm:bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQwMTU0NTk5OTkzNTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzNTIwMjc3NjkyNDk4MTA6MzMxMjY1NDA2OTA5OTYyNTIzMjE4MzQ1MDIwMTQ4OTQwODAZD/?prof_type=ibpr&msg_type=ig_dm&msg_type=ig_story_mention&social_message=True&gid=1774155"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "note": "Instagram handle (lowercase, no @) -> roster creator name. Used by scripts/sprout-mentions.py to map Sprout from.screen_name. The roster's instagram URLs are merged in automatically; add manual aliases or TikTok handles here.",
+ "instagram": {
+  "beavladut": "Beatrice Vladut",
+  "mr.freakk": "Zain Ul Abedeen (The Metaverse Guy)",
+  "charliehills": "Charlie Hills",
+  "laraacostar": "Lara Acosta",
+  "itstundeanthony": "Tunde Alao",
+  "moddy.talks": "Moddy Mankus",
+  "thelondonfounder": "Agi (The London Founder)",
+  "chrispathway": "Christian Zimmer",
+  "amichai.ai": "Amichai Sheqel",
+  "hila.naor_": "Hila Naor"
+ },
+ "tiktok": {}
+}
