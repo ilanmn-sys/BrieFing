@@ -1,6 +1,6 @@
 # LinkedIn post: Elevate London creator experience, summary + thanks (DRAFT 29.11.2026, not posted)
 
-Status: draft for Ilan. Photos from the event to be attached by Ilan (carousel: group photo first, then workshop, headset tour, dinner). Do not mention reserve duty. Yuval Apeloig is NOT tagged (R-33; Ilan has not answered whether to thank her). Tags: 29 in the body, 15 in the first comment. Replace "@Name" with a real LinkedIn mention when posting (no profile URLs were found).
+Status: draft for Ilan. Photos from the event to be attached by Ilan (carousel: group photo first, then workshop, headset tour, dinner). Do not mention reserve duty. Yuval Apeloig is NOT tagged (R-33; Ilan has not answered whether to thank her). Tags: 29 in the body, 13 in the first comment (Ilan: no Reut Efroni, no Reut Shemesh, no Yuval). Replace "@Name" with a real LinkedIn mention when posting (no profile URLs were found).
 
 ## Post (English)
 
@@ -34,13 +34,13 @@ Thank you also to the Balthazar team for the dinner. More names in the first com
 
 If you run creator programs at events: what do you give creators, a seat or something to build?
 
-## First comment (thanks, 15 tags)
+## First comment (thanks, 13 tags)
 
 More thank-yous, because this took a village:
 Swag and the London office: @Alba Cama, @Dana Terracina, @Francesca de Panizza
 AI credits: @Tomer Aloni
 Travel and logistics: @Etty Dolev Koshcher, @Sharon Shulman, @Rotem Zvi, @Nitzan Sharon
-Growth team: @Reut Efroni, @Reut Shemesh, @Shirley Carlebach
+Growth team: @Shirley Carlebach
 Masterclasses: @Shoshi Davis
 Ambassador program: @Lee-at Fuss
 Thank you all.
@@ -55,6 +55,6 @@ Thank you all.
 
 - "Fifth Elevate in London" is from your message; verify.
 - "Dinner for 44" and the four headset-tour products come from your 25.11 wrap-up. "Stories within hours": 29 story mentions on event day were verified via Sprout (9 of 10 creators).
-- Sidekick host: untagged as you said. Reut Efroni vs Reut Shemesh: confirm both are right to thank.
+- Sidekick host: untagged as you said. Both Reuts removed (Ilan 29.11).
 - Companies Pinnacle and We Are Alive: not named (dropped for length). Add if you want.
 - The first comment can be posted right after the post to keep the body under the tag limit.
