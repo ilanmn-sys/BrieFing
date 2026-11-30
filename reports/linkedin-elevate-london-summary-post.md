@@ -1,6 +1,6 @@
 # LinkedIn post: Elevate London creator experience, summary + thanks (DRAFT v2 30.11.2026, not posted)
 
-Status: draft for Ilan. Photos from the event to be attached by Ilan (carousel: group photo first, then workshop, headset tour, dinner). Do not mention reserve duty. Yuval Apeloig is NOT tagged (R-33; Ilan has not answered whether to thank her). Tags (v7): 10 creators in the body, 19 in the first comment, 16 in the second comment (Ilan: no Reut Efroni, no Reut Shemesh, no Yuval). Replace "@Name" with a real LinkedIn mention when posting (no profile URLs were found).
+Status: draft for Ilan. Photos from the event to be attached by Ilan (carousel: group photo first, then workshop, headset tour, dinner). Do not mention reserve duty. Yuval Apeloig is NOT tagged (R-33; Ilan has not answered whether to thank her). Tags (v7): 17 in the body (10 creators + 7 workshop), 12 in the first comment, 16 in the second comment (Ilan: no Reut Efroni, no Reut Shemesh, no Yuval). Replace "@Name" with a real LinkedIn mention when posting (no profile URLs were found).
 
 ## Post (English)
 
@@ -10,7 +10,7 @@ Creators who explain AI online are the earliest adopters I know. That's why we d
 
 This was my fifth Elevate in London, and the most special one: our second creator experience in a month, after Elevate NYC.
 
-After NYC, our product team reviewed what each creator had tried to build and rebuilt the London workshop around it: less demo, more building agents for their own work, with our builders sitting next to each creator one-on-one.
+After NYC, @Shir Yarkoni, @Simon Shubbar and @Aviya Sela from our product team reviewed what each creator had tried to build and rebuilt the London workshop around it: less demo, more building agents for their own work. @Daniel Lereya opened it, and our builders @Dor Cohen, @Kate Nir and @Aviad Danziger sat next to each creator one-on-one.
 
 Creators try new tools before almost anyone, and they show us exactly where people get stuck. NYC creators were still posting about what they built weeks later.
 
@@ -22,10 +22,9 @@ And to the team behind it, thank you in the comments.
 
 If you work with creators: do you bring them in for a launch, or keep building with them after it?
 
-## First comment (team, 19 tags)
+## First comment (team, 12 tags)
 
 Thank you to the people who made it happen:
-Workshop: @Shir Yarkoni, @Simon Shubbar, @Aviya Sela, @Daniel Lereya, and our builders @Dor Cohen, @Kate Nir, @Aviad Danziger
 Accounts and credits: @Daria Jona
 Tour and event day: @Nora Wallenius, @Sophie Spence, @Alice Simpson
 Procurement: @Adaya Brum
