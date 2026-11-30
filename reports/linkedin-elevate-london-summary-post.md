@@ -16,7 +16,7 @@ Creators try new tools before almost anyone, and they show us exactly where peop
 
 A one-off event gets you a post. Working with creators over time gets you early adopters who keep learning, experimenting and sharing with their communities.
 
-Thank you to the ten creators who gave us two days of their time: @Charlie Hills, @Lara Acosta, @Moddy Mankus, @Beatrice Vladut, @Agi, @Tunde Alao, @Christian Zimmer, @Zain Ul Abedeen, @Amichai Sheqel and @Hila Naor.
+Thank you to the ten creators who gave us two days of their time: @Charlie Hills, @Lara Acosta, @Modestas Mankus, @Beatrice Vladut, Agi (The London Founder), Tunde Alao, @Christian Zimmer, @Zain Ul Abedeen, @Amichai Sheqel and @Hila Naor.
 
 And to the team behind it, thank you in the comments.
 
@@ -57,3 +57,17 @@ Thank you all.
 - Sidekick host: untagged as you said. Both Reuts removed (Ilan 29.11).
 - Companies Pinnacle and We Are Alive: not named (dropped for length). Add if you want.
 - The first comment can be posted right after the post to keep the body under the tag limit.
+
+## Creator LinkedIn tags (checked 30.11, CRM + Google via Bright Data)
+| Creator | Name to tag | Profile |
+|---|---|---|
+| Charlie Hills | Charlie Hills | https://uk.linkedin.com/in/charlie-hills |
+| Lara Acosta | Lara Acosta | https://uk.linkedin.com/in/laraacostar |
+| Moddy | Modestas Mankus | https://uk.linkedin.com/in/modestasmankus |
+| Beatrice Vladut | Beatrice Vladut | https://uk.linkedin.com/in/beatricevladut |
+| Christian Zimmer | Christian Zimmer | https://ch.linkedin.com/in/christian-zimmer-4b482b252 |
+| Zain Ul Abedeen | Zain Ul Abedeen | https://uk.linkedin.com/in/mrfreak72 |
+| Amichai Sheqel | Amichai sheqel | https://il.linkedin.com/in/amichai-sheqel-0519091ab |
+| Hila Naor | Hila Naor (likely) | https://il.linkedin.com/in/hila-naor |
+| Agi (The London Founder) | no LinkedIn found | plain text |
+| Tunde Alao | no LinkedIn found | plain text |
