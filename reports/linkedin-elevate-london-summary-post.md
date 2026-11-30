@@ -4,7 +4,7 @@ Status: draft for Ilan. Photos from the event to be attached by Ilan (carousel: 
 
 ## Post (English)
 
-(v2, 30.11: angle = why a second creator event matters and the value of ongoing work with creators as early adopters)
+(v3, 30.11: credits woven into the story instead of a list at the end)
 
 Creators who explain AI online are the earliest adopters I know. That's why we didn't stop at one event with them.
 
@@ -12,7 +12,11 @@ This was my fifth Elevate in London, and the most special one: our second creato
 
 The second one mattered more than the first.
 
-After NYC, our product team went through what each creator had tried to build. London's workshop was rebuilt around that: less demo, more building agents for their own work, next to the people who make the product.
+After NYC, @Shir Yarkoni, @Simon Shubbar and @Aviya Sela from our product team went through what each creator had tried to build, and rebuilt the London workshop around it: less demo, more building agents for their own work. @Daniel Lereya opened it, and @Daria Jona made sure every creator walked in with an account and credits ready.
+
+Before the workshop, @Nora Wallenius took them on a tour of the event, with @Philipp Dess, @Amit Ben and @Simon Harris showing what they build at their booths. @Sophie Spence and @Alice Simpson kept the day running, and @Adaya Brum made sure everything behind the scenes was in place on time.
+
+The right creators were in the room thanks to our partners: @Vin Matano, @Melissa Bedoya and @Tara Crymble at Creator Buzz, @Margo at Narrative and @Zohar Dublin at Scherf. And @Or Elmaliah and @Allison Grey were with me on this from the first idea.
 
 Why we keep doing this:
 • Creators learn by doing, then teach by doing. Millions of people learn new tech from them
@@ -21,19 +25,9 @@ Why we keep doing this:
 
 A one-off event gets you a post. Working with creators over time gets you early adopters who keep learning, experimenting and sharing with their communities.
 
-To the ten who gave us two days of their time and creativity:
-@Charlie Hills, @Lara Acosta, @Moddy Mankus, @Beatrice Vladut, @Agi, @Tunde Alao, @Christian Zimmer, @Zain Ul Abedeen, @Amichai Sheqel and @Hila Naor.
+Thank you to the ten who gave us two days of their time and creativity: @Charlie Hills, @Lara Acosta, @Moddy Mankus, @Beatrice Vladut, @Agi, @Tunde Alao, @Christian Zimmer, @Zain Ul Abedeen, @Amichai Sheqel and @Hila Naor.
 
-And thank you to everyone who made it happen:
-The workshop: @Shir Yarkoni and @Simon Shubbar, who led it, @Aviya Sela, and @Daniel Lereya, who opened it.
-The tour and booths: @Nora Wallenius, @Philipp Dess, @Amit Ben and @Simon Harris.
-The Elevate and events team on the day: @Sophie Spence and @Alice Simpson.
-Creators' accounts and credits: @Daria Jona.
-My team: @Or Elmaliah and @Allison Grey.
-Procurement: @Adaya Brum.
-Our partners: @Vin Matano, @Melissa Bedoya and @Tara Crymble at Creator Buzz, @Margo at Narrative, and @Zohar Dublin at Scherf.
-
-More names in the first comment, because no one did this alone.
+More people made this happen than fit in one post. They're in the first comment.
 
 If you work with creators: do you bring them in for a launch, or keep building with them after it?
 
