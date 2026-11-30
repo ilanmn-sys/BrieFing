@@ -11,7 +11,7 @@ Purpose (Ilan, 30.11): prevent overlap between brand influencer work (Communicat
 - Slack tools (reply in thread, search, get thread, notify in channel) linked but switched OFF: Ilan reviews and switches them on in the agent's Tools panel. A Slack-message trigger can only be set in the monday UI.
 
 ## Brief format (identity)
-Verdict first (✅ free to approach / ⚠️ talk to the owner first / ⛔ already contracted), then CRM item + owner + agency, deals with us (scope, dates, status, agency; NO fees, rates, budgets, POs, contract terms: "commercial details: ask the owner"), profiles + followers (source + date), 2–3 latest posts + engagement, monday.com content, one fit line. CRM first, web only for gaps. Reply where asked, asker's language. Never contact influencers/agencies, never change columns/stage/owner, never archive. Ignore own updates.
+Verdict first (✅ free to approach / ⚠️ talk to the owner first / ⛔ already contracted), then CRM item + owner + agency, deals with us (scope, dates, status, agency AND the amount as recorded on the CRM; Ilan approved showing amounts to colleagues 30.11; no POs or contract terms), profiles + followers (source + date), 2–3 latest posts + engagement, monday.com content, one fit line. CRM first, web only for gaps. Reply where asked, asker's language. Never contact influencers/agencies, never change columns/stage/owner, never archive. Ignore own updates.
 
 ## Sphera option (Ilan asked 30.11)
 Sphera (internal agent platform, Agent Factory; Brie Fing lives there) suits the Slack side better: a real Slack bot you @mention in a channel, replies in threads, Kremer/BigBrain access. Blockers today:
