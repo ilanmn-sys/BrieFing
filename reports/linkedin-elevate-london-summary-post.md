@@ -10,8 +10,6 @@ Creators who explain AI online are the earliest adopters I know. That's why we d
 
 This was my fifth Elevate in London, and the most special one: our second creator experience in a month, after Elevate NYC.
 
-The second one mattered more than the first.
-
 After NYC, our product team reviewed what each creator had tried to build and rebuilt the London workshop around it: less demo, more building agents for their own work, with our builders sitting next to each creator one-on-one.
 
 Creators try new tools before almost anyone, and they show us exactly where people get stuck. NYC creators were still posting about what they built weeks later.
