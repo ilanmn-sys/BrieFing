@@ -1,10 +1,10 @@
 # LinkedIn post: Elevate London creator experience, summary + thanks (DRAFT v2 30.11.2026, not posted)
 
-Status: draft for Ilan. Photos from the event to be attached by Ilan (carousel: group photo first, then workshop, headset tour, dinner). Do not mention reserve duty. Yuval Apeloig is NOT tagged (R-33; Ilan has not answered whether to thank her). Tags: 29 in the body, 13 in the first comment (Ilan: no Reut Efroni, no Reut Shemesh, no Yuval). Replace "@Name" with a real LinkedIn mention when posting (no profile URLs were found).
+Status: draft for Ilan. Photos from the event to be attached by Ilan (carousel: group photo first, then workshop, headset tour, dinner). Do not mention reserve duty. Yuval Apeloig is NOT tagged (R-33; Ilan has not answered whether to thank her). Tags (v7): 10 creators in the body, 19 in the first comment, 16 in the second comment (Ilan: no Reut Efroni, no Reut Shemesh, no Yuval). Replace "@Name" with a real LinkedIn mention when posting (no profile URLs were found).
 
 ## Post (English)
 
-(v6, 30.11: story first, all credits grouped at the end)
+(v7, 30.11: only the creators thanked in the post; team credits in two comments)
 
 Creators who explain AI online are the earliest adopters I know. That's why we didn't stop at one event with them.
 
@@ -18,20 +18,23 @@ Creators try new tools before almost anyone, and they show us exactly where peop
 
 A one-off event gets you a post. Working with creators over time gets you early adopters who keep learning, experimenting and sharing with their communities.
 
-To the ten creators who gave us two days of their time: @Charlie Hills, @Lara Acosta, @Moddy Mankus, @Beatrice Vladut, @Agi, @Tunde Alao, @Christian Zimmer, @Zain Ul Abedeen, @Amichai Sheqel and @Hila Naor. Thank you.
+Thank you to the ten creators who gave us two days of their time: @Charlie Hills, @Lara Acosta, @Moddy Mankus, @Beatrice Vladut, @Agi, @Tunde Alao, @Christian Zimmer, @Zain Ul Abedeen, @Amichai Sheqel and @Hila Naor.
 
-And thank you to the people who made it happen:
+And to the team behind it, thank you in the comments.
+
+If you work with creators: do you bring them in for a launch, or keep building with them after it?
+
+## First comment (team, 19 tags)
+
+Thank you to the people who made it happen:
 Workshop: @Shir Yarkoni, @Simon Shubbar, @Aviya Sela, @Daniel Lereya, and our builders @Dor Cohen, @Kate Nir, @Aviad Danziger
 Accounts and credits: @Daria Jona
 Tour and event day: @Nora Wallenius, @Sophie Spence, @Alice Simpson
 Procurement: @Adaya Brum
 Partners: @Vin Matano, @Melissa Bedoya, @Tara Crymble (Creator Buzz), @Margo (Narrative), @Zohar Dublin (Scherf)
 My team: @Or Elmaliah, @Allison Grey
-More in the first comment.
 
-If you work with creators: do you bring them in for a launch, or keep building with them after it?
-
-## First comment (thanks, 16 tags)
+## Second comment (more thanks, 16 tags)
 
 More thank-yous, because this took a village:
 Swag and the London office: @Alba Cama, @Dana Terracina, @Francesca de Panizza
