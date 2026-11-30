@@ -4,7 +4,7 @@ Status: draft for Ilan. Photos from the event to be attached by Ilan (carousel: 
 
 ## Post (English)
 
-(v3, 30.11: credits woven into the story instead of a list at the end)
+(v4, 30.11: credits woven in; workshop builders' one-on-one guidance; booth hosts moved to the first comment)
 
 Creators who explain AI online are the earliest adopters I know. That's why we didn't stop at one event with them.
 
@@ -12,9 +12,9 @@ This was my fifth Elevate in London, and the most special one: our second creato
 
 The second one mattered more than the first.
 
-After NYC, @Shir Yarkoni, @Simon Shubbar and @Aviya Sela from our product team went through what each creator had tried to build, and rebuilt the London workshop around it: less demo, more building agents for their own work. @Daniel Lereya opened it, and @Daria Jona made sure every creator walked in with an account and credits ready.
+After NYC, @Shir Yarkoni, @Simon Shubbar and @Aviya Sela from our product team went through what each creator had tried to build, and rebuilt the London workshop around it: less demo, more building agents for their own work. @Daniel Lereya opened it, and then our builders, @Dor Cohen, @Kate Nir, @Aviad Danziger and everyone who joined the room, sat with the creators one-on-one as they built. @Daria Jona made sure every creator walked in with an account and credits ready.
 
-Before the workshop, @Nora Wallenius took them on a tour of the event, with @Philipp Dess, @Amit Ben and @Simon Harris showing what they build at their booths. @Sophie Spence and @Alice Simpson kept the day running, and @Adaya Brum made sure everything behind the scenes was in place on time.
+Before the workshop, @Nora Wallenius took them on a tour of the event, with our booth teams showing what they build. @Sophie Spence and @Alice Simpson kept the day running, and @Adaya Brum made sure everything behind the scenes was in place on time.
 
 The right creators were in the room thanks to our partners: @Vin Matano, @Melissa Bedoya and @Tara Crymble at Creator Buzz, @Margo at Narrative and @Zohar Dublin at Scherf. And @Or Elmaliah and @Allison Grey were with me on this from the first idea.
 
@@ -31,13 +31,14 @@ More people made this happen than fit in one post. They're in the first comment.
 
 If you work with creators: do you bring them in for a launch, or keep building with them after it?
 
-## First comment (thanks, 13 tags)
+## First comment (thanks, 16 tags)
 
 More thank-yous, because this took a village:
 Swag and the London office: @Alba Cama, @Dana Terracina, @Francesca de Panizza
 AI credits: @Tomer Aloni
 Travel and logistics: @Etty Dolev Koshcher, @Sharon Shulman, @Rotem Zvi, @Nitzan Sharon
 Growth team: @Shirley Carlebach
+Booths: @Philipp Dess, @Amit Ben, @Simon Harris
 Masterclasses: @Shoshi Davis
 Ambassador program: @Lee-at Fuss
 Thank you all.
