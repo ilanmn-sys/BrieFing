@@ -1,28 +1,31 @@
-# LinkedIn post: Elevate London creator experience, summary + thanks (DRAFT 29.11.2026, not posted)
+# LinkedIn post: Elevate London creator experience, summary + thanks (DRAFT v2 30.11.2026, not posted)
 
 Status: draft for Ilan. Photos from the event to be attached by Ilan (carousel: group photo first, then workshop, headset tour, dinner). Do not mention reserve duty. Yuval Apeloig is NOT tagged (R-33; Ilan has not answered whether to thank her). Tags: 29 in the body, 13 in the first comment (Ilan: no Reut Efroni, no Reut Shemesh, no Yuval). Replace "@Name" with a real LinkedIn mention when posting (no profile URLs were found).
 
 ## Post (English)
 
-Ten creators. Two days. One room where nobody just watched.
+(v2, 30.11: angle = why a second creator event matters and the value of ongoing work with creators as early adopters)
 
-This was my fifth Elevate in London, and the most special one.
+Creators who explain AI online are the earliest adopters I know. That's why we didn't stop at one event with them.
 
-For years Elevate was about the stage. This time we built a day for the people who explain AI to millions of others online, and gave them something to build instead of something to watch.
+This was my fifth Elevate in London, and the most special one: our second creator experience in a month, after Elevate NYC.
 
-What happened:
-- A headset tour of the event: Sidekick, Notetaker, Vibe and Harmony, with the product people themselves
-- A hands-on workshop where each creator built their own AI agent
-- A dinner for 44 with creators, ambassadors and our team
+The second one mattered more than the first.
 
-My biggest takeaway: people trust AI when they've used it, not when they've seen a demo. When you put the product in their hands next to the people who built it, they take it straight into their own life and work. The first stories were live within hours.
+After NYC, our product team went through what each creator had tried to build. London's workshop was rebuilt around that: less demo, more building agents for their own work, next to the people who make the product.
+
+Why we keep doing this:
+• Creators learn by doing, then teach by doing. Millions of people learn new tech from them
+• They try new tools before almost anyone, and they show us exactly where people get stuck
+• The value compounds. NYC creators were still posting about what they built weeks later, and some of the London creators are already turning their agents into videos
+
+A one-off event gets you a post. Working with creators over time gets you early adopters who keep learning, experimenting and sharing with their communities.
 
 To the ten who gave us two days of their time and creativity:
-@Charlie Hills, @Lara Acosta, @Moddy Mankus, @Beatrice Vladut, @Agi, @Tunde Alao, @Christian Zimmer, @Zain Ul Abedeen, @Amichai Sheqel and @Hila Naor. You made it real.
+@Charlie Hills, @Lara Acosta, @Moddy Mankus, @Beatrice Vladut, @Agi, @Tunde Alao, @Christian Zimmer, @Zain Ul Abedeen, @Amichai Sheqel and @Hila Naor.
 
 And thank you to everyone who made it happen:
-
-The workshop: @Shir Yarkoni and @Simon Shubbar, who led it, @Aviya Sela, and @Daniel Lereya, who opened it with the creator Q&A.
+The workshop: @Shir Yarkoni and @Simon Shubbar, who led it, @Aviya Sela, and @Daniel Lereya, who opened it.
 The tour and booths: @Nora Wallenius, @Philipp Dess, @Amit Ben and @Simon Harris.
 The Elevate and events team on the day: @Sophie Spence and @Alice Simpson.
 Creators' accounts and credits: @Daria Jona.
@@ -30,9 +33,9 @@ My team: @Or Elmaliah and @Allison Grey.
 Procurement: @Adaya Brum.
 Our partners: @Vin Matano, @Melissa Bedoya and @Tara Crymble at Creator Buzz, @Margo at Narrative, and @Zohar Dublin at Scherf.
 
-Thank you also to the Balthazar team for the dinner. More names in the first comment, because no one did this alone.
+More names in the first comment, because no one did this alone.
 
-If you run creator programs at events: what do you give creators, a seat or something to build?
+If you work with creators: do you bring them in for a launch, or keep building with them after it?
 
 ## First comment (thanks, 13 tags)
 
