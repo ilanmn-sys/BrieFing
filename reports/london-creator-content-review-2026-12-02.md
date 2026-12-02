@@ -136,21 +136,20 @@ Thanks for pulling these together. Notes per creator below. Happy to jump on a q
 
 **Charlie: approved with small edits**
 - Great format: the two-step build and the "check with me before it..." line in the prompt are exactly right.
-- "42 ready-made agents" (VO and caption): let's confirm the number with us before it goes live. If it doesn't match, please change the line to "a library of ready-made agents".
+- "42 ready-made agents" (VO and caption): could he drop the number and just say "ready-made agents"? It changes often.
 - LinkedIn link: please swap it for his tracking link: https://monday.com?utm_medium=influencers&utm_source=elevate&utm_campaign=multi-multi-event-london-charlie. Use the same link in the "Comment AGENT" DMs on IG.
 - "Open AI Agents on monday.com" can read as "OpenAI". Could it be "Go to monday.com, open Agents and click New agent"? Then "monday agent" once in Step 2.
 - Could you send the links to his posted Story set?
 
 **Beatrice: approved with small edits**
 - Love it. The "brands are clients too" story and Magnus are exactly what we hoped for.
-- LinkedIn hook: could she open with her realisation instead of the event? e.g. "I give my agency clients a proper process. My brand partners? Spreadsheets and DMs. Elevate made me fix that."
-- One line on what Magnus does, e.g. "Magnus watches every brand deal on our board and flags who needs a follow-up, which draft is approved and whether boosting was included." Call it "a monday agent" once.
+- LinkedIn order: could she open with Magnus as the hook, then her realisation, then Elevate? e.g. "Meet Magnus, the monday agent that now runs my brand deals. He watches every deal on our board and flags who needs a follow-up, which draft is approved and whether boosting was included. I give my agency clients a proper process, but my brand partners got spreadsheets and DMs. At monday.com's Elevate in London, I fixed that."
 - IG caption typo: "Mag nus".
 - Story set: please add a link sticker with her tracking link: https://monday.com?utm_medium=influencers&utm_source=elevate&utm_campaign=multi-multi-event-london-beatrice
 
-**Moddy: a re-cut, please**
-- His invoice tracker is a great story, so let's make it the hero. Right now it's one line at the end of an event recap.
-- Could he open on the result ("I built an AI agent that chases my invoices and messages me every morning, from one prompt in 10 minutes") and show the agent running and the update arriving? Elevate can stay as a line or two of where he built it.
+**Moddy: great video, one ask**
+- Really nice video overall. The one thing we'd love is more stage for the invoice-tracker agent he built: right now it's one line at the end.
+- Could he give it a bit more screen time, e.g. show the agent running and the update arriving, and maybe tease it earlier ("...and I built an AI agent that chases my invoices")?
 - Please only show the WhatsApp part if it works as he built it.
 - Caption:
   - Add #MondayPartner and turn on the paid partnership label.
