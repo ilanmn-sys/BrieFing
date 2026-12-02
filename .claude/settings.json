@@ -3,5 +3,17 @@
     "allow": [
       "Bash(git push -u origin claude/kind-babbage-x6gaqa)"
     ]
+  },
+  "extraKnownMarketplaces": {
+    "agentic-builders-hub": {
+      "source": {
+        "source": "github",
+        "repo": "dapulse/agentic-builders-hub"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "sphera-agents-remote@agentic-builders-hub": true
   }
 }
