@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;background:#fff;font-family:Poppins,Arial,sans-serif;color:#1f1f3a;position:relative;overflow:hidden}
+h1{position:absolute;top:70px;left:0;right:0;text-align:center;font-size:52px;font-weight:700;letter-spacing:-.5px}
+h1 span{color:#6161ff}
+.sub{position:absolute;top:145px;left:0;right:0;text-align:center;font-size:24px;color:#676879}
+svg{position:absolute;top:0;left:0}
+.node{position:absolute;transform:translate(-50%,-50%);border-radius:22px;padding:16px 22px;font-weight:600;font-size:22px;text-align:center;white-space:nowrap;box-shadow:0 6px 18px rgba(31,31,58,.08)}
+.agent{background:#fff;border:3px solid #6161ff;color:#1f1f3a}
+.agent small{display:block;font-weight:400;font-size:15px;color:#676879;margin-top:2px}
+.tool{background:#f5f6f8;border:2px solid #d0d4e4;color:#323338;font-size:20px;padding:12px 20px;border-radius:999px}
+.core{position:absolute;left:540px;top:690px;transform:translate(-50%,-50%);width:360px;height:360px;border-radius:50%;background:#6161ff;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 14px 40px rgba(97,97,255,.35)}
+.core .t{font-size:34px;font-weight:700;line-height:1.1;margin-bottom:14px}
+.core .row{font-size:19px;line-height:1.55;opacity:.95}
+.core .row b{font-weight:600}
+.label{position:absolute;left:0;right:0;text-align:center;font-size:18px;font-weight:600;letter-spacing:2px;color:#9699a6;text-transform:uppercase}
+.foot{position:absolute;bottom:56px;left:0;right:0;text-align:center;font-size:24px;color:#323338}
+.foot b{color:#6161ff}
+</style></head>
+<body>
+<h1>One memory, <span>many agents</span></h1>
+<div class="sub">How I moved from scattered AI assistants to a command center</div>
+
+<svg width="1080" height="1350">
+  <g stroke="#6161ff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" fill="none" opacity=".55">
+    <line x1="540" y1="690" x2="250" y2="330"/>
+    <line x1="540" y1="690" x2="830" y2="330"/>
+    <line x1="540" y1="690" x2="140" y2="560"/>
+    <line x1="540" y1="690" x2="940" y2="560"/>
+    <line x1="540" y1="690" x2="140" y2="820"/>
+    <line x1="540" y1="690" x2="940" y2="820"/>
+    <line x1="540" y1="690" x2="540" y2="290"/>
+  </g>
+  <g stroke="#c3c6d4" stroke-width="2.5" fill="none">
+    <path d="M540 870 C540 960 170 990 170 1090"/>
+    <path d="M540 870 C540 960 355 990 355 1090"/>
+    <path d="M540 870 L540 1090"/>
+    <path d="M540 870 C540 960 725 990 725 1090"/>
+    <path d="M540 870 C540 960 910 990 910 1090"/>
+  </g>
+</svg>
+
+<div class="node agent" style="left:540px;top:290px">Pepper<small>chief of staff</small></div>
+<div class="node agent" style="left:250px;top:330px">Morning brief</div>
+<div class="node agent" style="left:830px;top:330px">Inbox triage</div>
+<div class="node agent" style="left:140px;top:560px">Reply<br>tracker</div>
+<div class="node agent" style="left:940px;top:560px">Content<br>watch</div>
+<div class="node agent" style="left:140px;top:820px">Creator<br>reports</div>
+<div class="node agent" style="left:940px;top:820px">LinkedIn<br>ideas</div>
+
+<div class="core">
+  <div class="t">Command<br>center</div>
+  <div class="row"><b>Context</b>: people, projects</div>
+  <div class="row"><b>IDs</b>: every board &amp; channel</div>
+  <div class="row"><b>Rules</b>: 45, one per mistake</div>
+  <div class="row"><b>Shared log</b>: check, then write</div>
+</div>
+
+<div class="label" style="top:1165px">The tools they work in</div>
+<div class="node tool" style="left:170px;top:1110px">monday.com</div>
+<div class="node tool" style="left:355px;top:1110px">Slack</div>
+<div class="node tool" style="left:540px;top:1110px">Gmail</div>
+<div class="node tool" style="left:725px;top:1110px">Calendar</div>
+<div class="node tool" style="left:910px;top:1110px">Drive</div>
+
+<div class="foot">Every agent checks the shared log <b>before</b> it acts, and writes one line <b>after</b>.</div>
+</body></html>
