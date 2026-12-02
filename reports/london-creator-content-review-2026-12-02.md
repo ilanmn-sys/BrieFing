@@ -165,6 +165,7 @@ Thanks for pulling these together. Notes per creator below. Happy to jump on a q
   - "monday agents" once, and @mondaydotcom.
 - Add #MondayPartner and the paid partnership label.
 - Her link for the "Comment MONDAY" DMs and the Story set: https://monday.com?utm_medium=influencers&utm_source=elevate&utm_campaign=multi-multi-event-london-agi
+- Which platforms will this go up on: the IG Reel only, or TikTok (@londonfounder) too? And what are her agreed deliverables?
 - I'll send video notes separately.
 
 Please send the updated versions before they go live.
