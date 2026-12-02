@@ -1,6 +1,6 @@
 # weekly-linkedin-post-proposal
 
-Wed 09:00 (`0 9 * * 3`). Disabled until a clean dry-run exists.
+Sun + Wed 09:00 (`0 9 * * 0,3`), for posts on Mon + Thu (Ilan, 02.12).
 
 ## What it does
 Builds one LinkedIn post proposal for Ilan from published, positive/neutral Tier 1–2 coverage on the news board (last 14 days) and the rolling activity doc when configured: three hook options, one body (≤150 words, no emoji, ≤3 hashtags, one call to action), source links, and notes (what's unverified, what needs approval). Optimizes to Pepper's "LinkedIn — what works" doc (`pepper/playbooks/linkedin-performance.md`) and adds a design idea (format, concept, on-image text). Delivers **one Slack DM to Ilan only** with the final post (26.10, Ilan). Forces nothing: if nothing suitable, it reports n/a.

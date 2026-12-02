@@ -2,10 +2,10 @@
   "id": "weekly-linkedin-post-proposal",
   "name": "Weekly LinkedIn post proposal",
   "group": "Agencies & content",
-  "cron": "0 9 * * 3",
+  "cron": "0 9 * * 0,3",
   "tz": "Asia/Jerusalem",
   "enabled": false,
-  "schedule": "Wed 09:00",
+  "schedule": "Sun + Wed 09:00 (posts Mon + Thu)",
   "cloud": {
     "mode": "live"
   }
