@@ -15,7 +15,7 @@ Verdict first (✅ free to approach / ⚠️ talk to the owner first / ⛔ alrea
 
 ## Sphera option (Ilan asked 30.11)
 Sphera (internal agent platform, Agent Factory; Brie Fing lives there) suits the Slack side better: a real Slack bot you @mention in a channel, replies in threads, Kremer/BigBrain access. Blockers today:
-- Ilan has no Sphera team: DevEx on-call must create a "Communications" team (Okta group "Communications team", 8 members); open question from Sphera Sensei: which domain (no "marketing" domain; closest: growth / bigbrain / business-engagement). Thread: https://monday.slack.com/archives/C05AM19ECGH/p1795980441504769
+- RESOLVED 02.12: "Communications" team exists in Sphera (domain `marketing`, Okta group "Communications team"). Thread: https://monday.slack.com/archives/C05AM19ECGH/p1795980441504769
 - Sphera agents can't be built from Claude MCP (Sensei: ask #ask-devex-ai).
 - Slack app needs IT approval; board access needs devex-agent-factory@monday.com added to the CRM board's workspace.
 Port this spec as-is once access exists.
