@@ -1,6 +1,6 @@
 # Command Center: data contract for `today/<date>` and `plans/<date>`
 
-The Command Center page (https://claude.ai/artifact/PbmhDaYyJsdoRZUQQPKj1q) reads **only its own db** on load.
+The Command Center page (https://claude.ai/artifact/PbmhDaYyJsdoRZUQQPKj1q, v39, the restored full page) renders at once and loads each live source in parallel with its own timeout; the "Morning brief" panel reads `today/<date>` and the plan reads `plans/<date>` from its db, so they work even when connectors are unavailable (e.g. on the phone).
 It calls no connector until Ilan clicks a button. Everything it shows comes from the two documents below,
 which the morning brief (and any agent that refreshes the brief) writes with `ArtifactData`.
 

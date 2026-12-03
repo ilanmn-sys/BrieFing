@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Ilan's Command Center</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -6,50 +7,50 @@
 /* A comms desk with a pulse: greeting + live counters + the day as a timeline on top,
    Claude's next moves as the hero, then the work. Each stream has its own colour. */
 :root{
-  --bg:#F2F0EB; --bg-glow1:rgba(14,124,134,.14); --bg-glow2:rgba(109,74,224,.12);
-  --panel:#FFFFFF; --panel-2:#FAF9F6; --sunk:#F1EFEA; --ink:#15171C; --muted:#5A6070; --faint:#8A8F9C; --line:#E4E1DA;
-  --shadow:0 1px 2px rgba(21,23,28,.05),0 8px 24px -12px rgba(21,23,28,.18);
-  --shadow-hi:0 2px 4px rgba(21,23,28,.06),0 18px 40px -16px rgba(21,23,28,.28);
+  --bg:#F3F3F1;
+  --panel:#FFFFFF; --panel-2:#F9F9F7; --sunk:#F0F0ED; --ink:#15171C; --muted:#565C6B; --faint:#81879A; --line:#E3E3DF;
+  --shadow:0 1px 2px rgba(21,23,28,.04);
+  --shadow-hi:0 2px 8px -2px rgba(21,23,28,.12);
   --accent:#0E7C86; --accent-soft:#DDF0F1; --accent-ink:#09545B; --on-accent:#FFFFFF;
   --task:#0E7C86; --task-soft:#DDF0F1; --mail:#C2610C; --mail-soft:#FBEBDD; --slack:#6D4AE0; --slack-soft:#ECE6FC; --agent:#2E8B57; --agent-soft:#E0F2E7; --day:#2F6FD0; --day-soft:#E2ECFB;
   --spark:#7B4BE0; --spark-2:#E0458B; --spark-soft:#F1EAFD;
   --crit:#C23A28; --crit-soft:#FBE7E3; --warn:#A2650C; --warn-soft:#FBF0DC; --ok:#2E8B57; --ok-soft:#E0F2E7; --idle:#6B7280; --idle-soft:#EEEDE9;
   --busy:#CBC7BE; --focus:#0E7C86; --free:#2E8B57; --req:#B4366E; --req-soft:#FAE3EE;
-  --who:#1F6F9E; --who-soft:#DFEEF7; --ldn:#2C3E8F; --ldn-soft:#E4E8F8;
+  --who:#1F6F9E; --who-soft:#DFEEF7;
   --f-display:"Bricolage Grotesque","Public Sans",system-ui,sans-serif;
   --f-body:"Public Sans","Heebo",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
   --r:16px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0D0F14; --bg-glow1:rgba(43,182,194,.16); --bg-glow2:rgba(140,108,255,.16);
-  --panel:#151821; --panel-2:#191D27; --sunk:#1D2130; --ink:#ECEEF4; --muted:#A0A6B6; --faint:#727A8C; --line:#262B38;
-  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px -14px rgba(0,0,0,.7);
-  --shadow-hi:0 2px 6px rgba(0,0,0,.5),0 22px 48px -18px rgba(0,0,0,.85);
+  --bg:#0F1116;
+  --panel:#161921; --panel-2:#1A1E27; --sunk:#1E222D; --ink:#ECEEF4; --muted:#A3A9B8; --faint:#757D8F; --line:#272C38;
+  --shadow:0 1px 2px rgba(0,0,0,.35);
+  --shadow-hi:0 4px 14px -4px rgba(0,0,0,.6);
   --accent:#3CC4CF; --accent-soft:#11303A; --accent-ink:#A6EEF3; --on-accent:#06191C;
   --task:#3CC4CF; --task-soft:#11303A; --mail:#F2A35B; --mail-soft:#3A2614; --slack:#A68BFF; --slack-soft:#251E44; --agent:#62D296; --agent-soft:#15301F; --day:#73A7FF; --day-soft:#16253F;
   --spark:#A98BFF; --spark-2:#FF6FAE; --spark-soft:#231C3D;
   --crit:#FF7D6B; --crit-soft:#3B1C17; --warn:#F0BC5E; --warn-soft:#382A12; --ok:#62D296; --ok-soft:#15301F; --idle:#9AA1B2; --idle-soft:#202432;
   --busy:#3A4052; --focus:#3CC4CF; --free:#62D296; --req:#FF7FB5; --req-soft:#3A1828;
-  --who:#6BC0F0; --who-soft:#12293A; --ldn:#9DB0FF; --ldn-soft:#1A2147;
+  --who:#6BC0F0; --who-soft:#12293A;
   color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0D0F14; --bg-glow1:rgba(43,182,194,.16); --bg-glow2:rgba(140,108,255,.16);
-  --panel:#151821; --panel-2:#191D27; --sunk:#1D2130; --ink:#ECEEF4; --muted:#A0A6B6; --faint:#727A8C; --line:#262B38;
-  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px -14px rgba(0,0,0,.7);
-  --shadow-hi:0 2px 6px rgba(0,0,0,.5),0 22px 48px -18px rgba(0,0,0,.85);
+  --bg:#0F1116;
+  --panel:#161921; --panel-2:#1A1E27; --sunk:#1E222D; --ink:#ECEEF4; --muted:#A3A9B8; --faint:#757D8F; --line:#272C38;
+  --shadow:0 1px 2px rgba(0,0,0,.35);
+  --shadow-hi:0 4px 14px -4px rgba(0,0,0,.6);
   --accent:#3CC4CF; --accent-soft:#11303A; --accent-ink:#A6EEF3; --on-accent:#06191C;
   --task:#3CC4CF; --task-soft:#11303A; --mail:#F2A35B; --mail-soft:#3A2614; --slack:#A68BFF; --slack-soft:#251E44; --agent:#62D296; --agent-soft:#15301F; --day:#73A7FF; --day-soft:#16253F;
   --spark:#A98BFF; --spark-2:#FF6FAE; --spark-soft:#231C3D;
   --crit:#FF7D6B; --crit-soft:#3B1C17; --warn:#F0BC5E; --warn-soft:#382A12; --ok:#62D296; --ok-soft:#15301F; --idle:#9AA1B2; --idle-soft:#202432;
   --busy:#3A4052; --focus:#3CC4CF; --free:#62D296; --req:#FF7FB5; --req-soft:#3A1828;
-  --who:#6BC0F0; --who-soft:#12293A; --ldn:#9DB0FF; --ldn-soft:#1A2147;
+  --who:#6BC0F0; --who-soft:#12293A;
   color-scheme:dark}
 
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{background:var(--bg);background-image:radial-gradient(900px 500px at 8% -10%,var(--bg-glow1),transparent 60%),radial-gradient(800px 480px at 100% 0%,var(--bg-glow2),transparent 55%);background-attachment:fixed;color:var(--ink);font:14px/1.5 var(--f-body);padding-block:24px 56px;padding-inline:16px;margin:0}
-.wrap{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 var(--f-body);padding-block:24px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));margin:0;overflow-x:hidden}
+.wrap{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:16px;min-width:0}
 a{color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
 [dir="auto"]{unicode-bidi:plaintext}
@@ -57,28 +58,26 @@ a{color:var(--accent)}
 /* ---------- Hero ---------- */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:end}
 .hello{font:800 clamp(28px,4.4vw,44px)/1.02 var(--f-display);letter-spacing:-.025em;margin:0;text-wrap:balance}
-.hello em{font-style:normal;background:linear-gradient(100deg,var(--spark),var(--spark-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hello em{font-style:normal;color:var(--accent)}
 .hero .sub{color:var(--muted);font-size:14px;margin-top:6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-end}
-.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:color-mix(in srgb,var(--panel) 80%,transparent);backdrop-filter:blur(6px);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--muted);white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--muted);white-space:nowrap}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--idle);flex:none}
-.dot.ok{background:var(--ok);box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 22%,transparent)}.dot.warn{background:var(--warn)}.dot.crit{background:var(--crit)}
+.dot.ok{background:var(--ok)}.dot.warn{background:var(--warn)}.dot.crit{background:var(--crit)}
 .dot.load{background:var(--accent);animation:pulse 1.2s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.3}}
 
 /* Live counters */
-.stats{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
-.stat{appearance:none;text-align:left;border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:14px 16px 12px;box-shadow:var(--shadow);cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;position:relative;overflow:hidden;color:var(--ink);font:inherit;transition:transform .18s ease,box-shadow .18s ease}
-.stat:hover{transform:translateY(-2px);box-shadow:var(--shadow-hi)}
-.stat::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--c-soft);opacity:.9}
-.stat .ico{position:absolute;right:14px;top:12px;z-index:1;font-size:16px;color:var(--c)}
-.stat b{font:800 34px/1 var(--f-display);font-variant-numeric:tabular-nums;letter-spacing:-.02em;position:relative;z-index:1}
-.stat .lbl{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--c)}
+.stats{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.stat{appearance:none;text-align:left;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:12px 14px 10px;box-shadow:var(--shadow);cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;position:relative;overflow:hidden;color:var(--ink);font:inherit;white-space:normal;transition:border-color .15s}
+.stat:hover{border-color:color-mix(in srgb,var(--c) 45%,var(--line));background:var(--panel)}
+.stat .ico{position:absolute;right:12px;top:10px;font-size:14px;color:var(--c);opacity:.8}
+.stat b{font:700 28px/1.05 var(--f-display);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stat .lbl{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--c)}
 .stat .hint{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stat.c-task{--c:var(--task);--c-soft:var(--task-soft)}.stat.c-mail{--c:var(--mail);--c-soft:var(--mail-soft)}.stat.c-slack{--c:var(--slack);--c-soft:var(--slack-soft)}.stat.c-agent{--c:var(--agent);--c-soft:var(--agent-soft)}
 .stat.c-spark{--c:var(--spark);--c-soft:var(--spark-soft)}
 .stat.c-who{--c:var(--who);--c-soft:var(--who-soft)}
-.stat.c-spark b{background:linear-gradient(100deg,var(--spark),var(--spark-2));-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* Day timeline */
 .dayline{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:12px 16px 10px}
@@ -90,7 +89,7 @@ a{color:var(--accent)}
 .seg{position:absolute;top:5px;bottom:5px;border-radius:7px;background:var(--busy);min-width:3px}
 .seg.focus{background:repeating-linear-gradient(135deg,var(--focus) 0 6px,color-mix(in srgb,var(--focus) 75%,var(--panel)) 6px 12px)}
 .seg.gap{background:none;border:1.5px dashed color-mix(in srgb,var(--free) 70%,transparent);top:9px;bottom:9px}
-.nowline{position:absolute;top:0;bottom:0;width:2px;background:var(--spark-2);box-shadow:0 0 0 3px color-mix(in srgb,var(--spark-2) 20%,transparent)}
+.nowline{position:absolute;top:0;bottom:0;width:2px;background:var(--spark-2)}
 .nowline::before{content:"";position:absolute;top:-3px;left:-4px;width:10px;height:10px;border-radius:50%;background:var(--spark-2)}
 .ticks{display:flex;justify-content:space-between;font:11px var(--f-mono);color:var(--faint);margin-top:5px}
 .ticks span:nth-child(odd){visibility:visible}
@@ -116,10 +115,10 @@ a{color:var(--accent)}
 /* ---------- Buttons & fields ---------- */
 button{font:600 13px/1.2 var(--f-body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:background-color .15s,border-color .15s,transform .12s,box-shadow .15s}
 button:hover{background:var(--sunk);border-color:color-mix(in srgb,var(--ink) 18%,var(--line))}
-button:active{transform:scale(.97)}
+button:active{transform:scale(.98)}
 button:disabled{opacity:.5;cursor:default;transform:none}
-button.pri{background:linear-gradient(120deg,var(--accent),color-mix(in srgb,var(--accent) 70%,var(--spark)));border-color:transparent;color:var(--on-accent);box-shadow:0 6px 16px -8px var(--accent)}
-button.pri:hover{filter:brightness(1.07)}
+button.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+button.pri:hover{background:color-mix(in srgb,var(--accent) 88%,var(--ink));border-color:transparent}
 button.spark{color:var(--spark);border-color:color-mix(in srgb,var(--spark) 35%,transparent);background:var(--spark-soft)}
 button.ghost{border-color:transparent;background:none;color:var(--muted)}
 button.ghost:hover{background:var(--sunk);color:var(--ink)}
@@ -131,12 +130,12 @@ label.f{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:60
 .hint{font-size:12.5px;color:var(--muted)}
 
 /* ---------- Panels ---------- */
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);min-width:0;box-shadow:var(--shadow);overflow:hidden}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;min-width:0;box-shadow:var(--shadow);overflow:hidden}
 .panel.collapsed>:not(.ph){display:none!important}.panel.collapsed .ph{border-bottom:0}
 .ph .fold{margin-left:auto;background:transparent;border:0;padding:4px 8px;color:var(--muted);font-size:14px;line-height:1;cursor:pointer;border-radius:6px}.ph .fold:hover{background:var(--sunk);color:var(--ink)}.ph .fold span{display:inline-block;transition:transform .15s}.panel.collapsed .ph .fold span{transform:rotate(-90deg)}
 .ph{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 16px;border-bottom:1px solid var(--line)}
-.ph h2{font:700 17px/1.2 var(--f-display);letter-spacing:-.01em;margin:0;display:flex;align-items:center;gap:10px}
-.ph h2 .ic{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-size:14px;background:var(--c-soft,var(--sunk));color:var(--c,var(--ink))}
+.ph h2{font:700 16px/1.2 var(--f-display);letter-spacing:-.01em;margin:0;display:flex;align-items:center;gap:10px}
+.ph h2 .ic{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:14px;background:var(--c-soft,var(--sunk));color:var(--c,var(--ink))}
 .ph .meta{color:var(--faint);font-size:12px;margin-left:auto}
 .panel.c-task{--c:var(--task);--c-soft:var(--task-soft)}.panel.c-mail{--c:var(--mail);--c-soft:var(--mail-soft)}.panel.c-slack{--c:var(--slack);--c-soft:var(--slack-soft)}
 .panel.c-req{--c:var(--req);--c-soft:var(--req-soft)}.stat.c-req{--c:var(--req);--c-soft:var(--req-soft)}
@@ -153,13 +152,12 @@ label.f{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:60
 .checkin .card .k{color:var(--day)}
 
 /* ---------- Claude's next moves ---------- */
-.ideas{position:relative;border:1px solid transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,linear-gradient(120deg,var(--spark),var(--spark-2),var(--accent)) border-box}
-.ideas .ph{border-bottom-color:color-mix(in srgb,var(--spark) 18%,var(--line))}
-.ideas .ph h2 .ic{background:linear-gradient(135deg,var(--spark),var(--spark-2));color:#fff}
+.ideas{border-color:color-mix(in srgb,var(--spark) 32%,var(--line))}
+.ideas .ph h2 .ic{background:var(--spark-soft);color:var(--spark)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;padding:14px 16px 16px;counter-reset:move}
-.card{counter-increment:move;border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:7px;background:var(--panel-2);min-width:0;position:relative;transition:transform .18s ease,box-shadow .18s ease,border-color .18s}
-.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hi);border-color:color-mix(in srgb,var(--spark) 40%,var(--line))}
-.card::before{content:counter(move,decimal-leading-zero);position:absolute;right:12px;top:10px;font:800 22px/1 var(--f-display);color:color-mix(in srgb,var(--spark) 22%,transparent)}
+.card{counter-increment:move;border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:7px;background:var(--panel-2);min-width:0;position:relative;transition:border-color .15s}
+.card:hover{border-color:color-mix(in srgb,var(--spark) 40%,var(--line))}
+.card::before{content:counter(move);position:absolute;right:12px;top:10px;font:700 13px/1 var(--f-mono);color:var(--faint)}
 .card .k{font:700 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--spark)}
 .card b{font:600 15px/1.35 var(--f-body);overflow-wrap:anywhere;padding-right:30px}
 .card p{margin:0;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
@@ -229,8 +227,8 @@ main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px;ali
 .rh .d b{font-weight:600;color:var(--ink)}
 .rh .r{font:500 12.5px var(--f-mono);font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;text-align:right;background:var(--sunk);border-radius:999px;padding:1px 8px}
 .mark{width:10px;height:10px;border-radius:50%;margin-top:6px;background:var(--idle);box-shadow:0 0 0 3px color-mix(in srgb,currentColor 0%,transparent)}
-.mark.crit{background:var(--crit);box-shadow:0 0 0 3px color-mix(in srgb,var(--crit) 22%,transparent)}
-.mark.warn{background:var(--warn);box-shadow:0 0 0 3px color-mix(in srgb,var(--warn) 22%,transparent)}
+.mark.crit{background:var(--crit)}
+.mark.warn{background:var(--warn)}
 .mark.ok{background:var(--ok)}.mark.acc{background:var(--c,var(--accent))}
 .acts{display:flex;flex-wrap:wrap;gap:6px;padding-left:22px}
 .acts button.sm:not(.pri):not(.spark){background:transparent}
@@ -238,7 +236,7 @@ main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px;ali
 .pill{display:inline-block;font:700 10.5px/1.7 var(--f-body);letter-spacing:.05em;border-radius:999px;padding:0 8px;text-transform:uppercase;margin-left:6px;vertical-align:1px}
 .pill.crit{background:var(--crit-soft);color:var(--crit)}.pill.warn{background:var(--warn-soft);color:var(--warn)}.pill.ok{background:var(--ok-soft);color:var(--ok)}
 .tri{padding-left:22px;display:flex;flex-direction:column;gap:6px;font-size:13px}.tri .w{color:var(--muted)}.tri .w b{color:var(--spark);font-weight:600}
-.dtasks{display:flex;flex-wrap:wrap;gap:6px}.dtasks button{background:var(--spark-soft);color:var(--spark);border-color:color-mix(in srgb,var(--spark) 30%,transparent)}
+.dtasks{display:flex;flex-wrap:wrap;gap:6px}.dtasks button{white-space:normal;text-align:start;max-width:100%;background:var(--spark-soft);color:var(--spark);border-color:color-mix(in srgb,var(--spark) 30%,transparent)}
 @media (max-width:620px){.tri{padding-left:0}}.pill.idle{background:var(--idle-soft);color:var(--idle)}
 .row.flash{background:var(--spark-soft);box-shadow:inset 3px 0 0 var(--spark)}
 .row.acted{opacity:.62}.row.acted:hover,.row.acted:focus-within{opacity:1}
@@ -305,16 +303,8 @@ main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px;ali
 .chanpick button[aria-pressed="true"]{background:var(--slack-soft);border-color:color-mix(in srgb,var(--slack) 40%,transparent);color:var(--slack)}
 
 .panel.c-who{--c:var(--who);--c-soft:var(--who-soft);border-color:color-mix(in srgb,var(--who) 35%,var(--line))}
-.panel.c-ldn{--c:var(--ldn);--c-soft:var(--ldn-soft)}
 a.btnl{display:inline-flex;align-items:center;gap:6px;font:600 12.5px/1.2 var(--f-body);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 10px;text-decoration:none;white-space:nowrap}
 a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb,var(--c,var(--accent)) 40%,var(--line))}
-.ldn{padding:12px 16px 14px;display:flex;flex-direction:column;gap:10px}
-.ldn-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center}
-.ldn-t{font:800 34px/1 var(--f-display);font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:var(--ldn)}
-.ldn ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:13px}
-.ldn li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:8px;align-items:baseline}
-.ldn li .w{font:500 12px var(--f-mono);font-variant-numeric:tabular-nums;color:var(--muted)}
-.ldn li span{min-width:0;overflow-wrap:anywhere}
 .sugg{display:flex;flex-direction:column;gap:8px;padding:10px 16px;border-bottom:1px solid var(--line)}
 .sugg .sh{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
 .sugg .sh b{font:700 13px var(--f-display)}
@@ -340,7 +330,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
 .prep .ppl{display:flex;flex-wrap:wrap;gap:4px}
 .prep .ppl span{font-size:12px;background:var(--sunk);border-radius:999px;padding:1px 8px;overflow-wrap:anywhere}
 .prep .agd{white-space:pre-wrap;background:var(--sunk);border-radius:10px;padding:8px 10px;max-height:140px;overflow:auto;overflow-wrap:anywhere;font-size:12.5px}
-.prep .err{margin:0}
+.prep details .err{margin:0}
 @media (max-width:620px){.sb{grid-template-columns:minmax(0,1fr)}.prep summary{grid-template-columns:minmax(0,1fr)}.prep summary .d{grid-column:1}}
 .flag{background:var(--warn-soft);color:var(--warn);border-radius:10px;padding:7px 10px;font-weight:600;font-size:13px;overflow-wrap:anywhere}
 .vsw{display:flex;gap:6px;flex-wrap:wrap}
@@ -350,11 +340,35 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
 .learn{padding:14px 16px;display:flex;flex-direction:column;gap:10px}
 .learn .line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .foot{color:var(--faint);font-size:12.5px;text-align:center;max-width:72ch;margin:6px auto 0;text-wrap:balance}
+/* Morning brief (today/<date> in the page's db) */
+.notice{border:1px solid color-mix(in srgb,var(--warn) 40%,var(--line));background:var(--warn-soft);color:var(--ink);border-radius:12px;padding:10px 14px;font-size:13px;display:flex;gap:8px 12px;align-items:center;flex-wrap:wrap}
+.notice b{color:var(--warn)}
+.unav{padding:14px 16px;color:var(--muted);font-size:13px;display:flex;gap:10px;align-items:baseline}
+.unav::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--idle);flex:none;transform:translateY(-1px)}
+.unav button{margin-left:auto;align-self:center}
+.tabs:empty{display:none}
+.brief{display:flex;flex-direction:column}
+.brief .bctx{margin:0;padding:12px 16px 0;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.brief h3{margin:0;padding:14px 16px 6px;font:700 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.top3{list-style:none;margin:0;padding:0 16px 4px;display:flex;flex-direction:column;gap:8px;counter-reset:t3}
+.top3 li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:2px 10px;counter-increment:t3}
+.top3 li::before{content:counter(t3);grid-row:span 3;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:700 12px var(--f-display);background:var(--crit-soft);color:var(--crit)}
+.top3 b{font-weight:600;overflow-wrap:anywhere}.top3 b a{color:inherit}
+.top3 span{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.wrow .sug{white-space:pre-wrap;min-height:110px;font-size:13.5px}
+.wrow .ask{color:var(--ink);font-size:13.5px;overflow-wrap:anywhere}
+.wrow.handled{opacity:.6;flex-direction:row;align-items:center;gap:8px;padding-block:8px}
+.wrow .line{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.wrow .out{font-size:12.5px;font-weight:500}.wrow .out.ok{color:var(--ok)}.wrow .out.bad{color:var(--crit)}
+.bk a.btnl{font-size:12px}
+@media (max-width:620px){.tabs{flex-wrap:wrap;overflow-x:visible}}
+.mv{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.mv input[type=time],.mv select{padding:3px 6px;font:500 12.5px var(--f-mono);border-radius:8px}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:500;max-width:calc(100% - 32px);box-shadow:var(--shadow-hi);z-index:9;animation:drop .2s ease}
 
 @media (max-width:1000px) and (min-width:621px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat.c-who{grid-column:span 2}}
 @media (max-width:900px){main{grid-template-columns:minmax(0,1fr)}.col.work{order:-1}.hero{grid-template-columns:minmax(0,1fr)}.chips{justify-content:flex-start}}
-@media (max-width:620px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat.c-who{grid-column:span 2}.ldn-top{grid-template-columns:minmax(0,1fr)}.chip{padding:3px 8px;font-size:11.5px}.stat b{font-size:28px}.rh{grid-template-columns:auto minmax(0,1fr)}.rh .r{grid-column:2;justify-self:start}.acts{padding-left:0}.drawer{margin-left:0}.ev{grid-template-columns:82px minmax(0,1fr)}.ticks span:nth-child(even){visibility:hidden}.dayline .legend{display:none}}
+@media (max-width:620px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat.c-who{grid-column:span 2}.chip{padding:3px 8px;font-size:11.5px}.stat b{font-size:24px}.ph{padding:12px 14px}.row{padding:12px 14px}.cards{padding:12px 14px 14px}.hello{font-size:28px}.wrap{gap:12px}.rh{grid-template-columns:auto minmax(0,1fr)}.rh .r{grid-column:2;justify-self:start}.acts{padding-left:0}.drawer{margin-left:0}.ev{grid-template-columns:82px minmax(0,1fr)}.ticks span:nth-child(even){visibility:hidden}.dayline .legend{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
@@ -367,7 +381,15 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     <div class="chips" id="chips"></div>
   </header>
 
+  <div class="notice" id="notice" role="status" hidden></div>
+
   <section class="stats" id="stats" aria-label="At a glance"></section>
+
+  <section class="panel c-who" aria-labelledby="br-h" id="sec-brief" hidden>
+    <div class="ph"><h2 id="br-h"><span class="ic">☀</span>Morning brief</h2><span class="meta" id="br-meta"></span>
+      <button class="sm ghost" id="br-refresh" type="button" hidden title="Runs the morning brief again; it rewrites this panel">↻ Rebuild brief</button></div>
+    <div class="brief" id="brief"><div class="skel"></div></div>
+  </section>
 
   <section class="panel c-who" aria-labelledby="led-h" id="sec-ledger">
     <div class="ph"><h2 id="led-h"><span class="ic">🧠</span>Who's waiting on whom</h2><span class="meta" id="led-meta"></span></div>
@@ -401,11 +423,6 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
 
   <main>
     <div class="col">
-      <section class="panel c-ldn" aria-labelledby="ldn-h" id="sec-london">
-        <div class="ph"><h2 id="ldn-h"><span class="ic">🇬🇧</span>Elevate London</h2><span class="meta" id="ldn-meta">23.11.2026</span></div>
-        <div class="ldn" id="london"></div>
-      </section>
-
       <section class="panel c-day" aria-labelledby="prep-h" id="sec-prep">
         <div class="ph"><h2 id="prep-h"><span class="ic">🧾</span>Meeting prep</h2><span class="meta" id="prep-meta"></span></div>
         <div class="prep" id="prep"><div class="skel"></div></div>
@@ -465,7 +482,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     </div>
   </main>
 
-  <p class="foot">Live from monday (your projects, requests and the Shared Memory ledger), Gmail, Google Calendar, Slack and your Claude routines, with your own connector access. Nothing is written until you click. Email replies are saved to Gmail Drafts and never sent; Slack replies are drafts unless you confirm Send, and replies to outside people are drafts only.</p>
+  <p class="foot">Live from monday (your projects, requests and the Shared Memory ledger), Gmail, Google Calendar, Slack and your Claude routines, with your own connector access. The morning brief and today's plan come from the page's own data, so they show even when the live sources can't load. Nothing is written until you click. Email replies are saved to Gmail Drafts and never sent; Slack replies are drafts unless you confirm Send, and replies to outside people are drafts only.</p>
 </div>
 
 <script>
@@ -517,11 +534,12 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   const LED_TABS = [['q', '📥 Waiting on you'], ['w', "🔁 You're waiting on"], ['d', '✍️ Ready to send'], ['x', '⚖️ Decisions']];
   const DECIDE_RX = /decid|decision|approv|budget|sign[- ]?off|go\/no|להחליט|החלטה|אישור|לאשר|תקציב/i;
   const WORK_RX = /draft|brief|proposal|deck|plan|write|narrative|pitch|outline|review|prep|טיוט|בריף|הצעה|מצגת|לכתוב|כתיבת|תכנון|הכנה/i;
-  const LONDON = { date: '2026-11-23', hideAfter: '2026-11-25', brief: 'https://claude.ai/artifact/PPZ1hBxKR2nq1XgmP31qch' };
 
   // ---- State ----
   const st = { ledger: null, ledgerTab: 'q', collect: null, requests: null, rqTab: 'mine', tasks: null, inbox: null, slack: null, mentions: null, chan: null, mine: null, slTab: 'dm', events: { 0: null, 1: null }, agents: null, src: {}, tab: 'today', day: 0, ideas: [], openDrawer: null, doneIds: new Set(), subMeta: undefined, subMetaErr: '', subOpen: new Set() };
-  let mcp = null, sample = null, db = null, planOwner = null;   // planOwner: false = not the owner (the prepared plan is read-only)
+  let mcp = null, sample = null, db = null, planOwner = null;
+  let liveOff = false, sampleReady = false, dbMissing = false;   // liveOff: this view has no connectors; sampleReady: use('sample') has answered
+  st.late = {};   // planOwner: false = not the owner (the prepared plan is read-only)
 
   // ---- Small helpers ----
   const $ = (id) => document.getElementById(id);
@@ -610,16 +628,21 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     const ag = st.agents || [], bad = ag.filter((a) => /FAIL/.test((a.last_run || {}).status || '')).length;
     const moves = touchedHere.size;
     const lq = ledgerList('q').length, lfu = ledgerFuDue().length;
+    const ld = (k) => liveOff ? 'not in this view' : st.late[k] ? 'did not load' : 'loading…';
     const tile = (cls, ico, lbl, val, hint, target) => h('button', { class: 'stat ' + cls, type: 'button', onclick: () => { const el = $(target); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } },
       h('span', { class: 'ico' }, ico), h('span', { class: 'lbl' }, lbl), h('b', {}, val), h('span', { class: 'hint' }, hint));
-    $('stats').replaceChildren(
-      tile('c-who', '⧗', 'Waiting', st.ledger ? lq + lfu : '–', st.ledger ? lq + ' question' + (lq === 1 ? '' : 's') + ' · ' + lfu + ' follow-up' + (lfu === 1 ? '' : 's') + ' due' : (st.ledgerErr ? 'ledger unavailable' : 'loading…'), 'sec-ledger'),
-      tile('c-task', '☰', 'Today', st.tasks ? todayTasks.length : '–', st.tasks ? overdue + ' overdue on the board' : 'loading…', 'sec-tasks'),
-      tile('c-mail', '✉', 'Unread', st.inbox ? mail.length : '–', st.inbox ? (vip ? vip + ' from VIPs' : 'most important first') : 'loading…', 'sec-inbox'),
-      tile('c-slack', '#', 'Slack', st.slack ? slack.length : '–', st.slack ? dmList().length + ' DMs · ' + mentionList().length + ' mentions' : 'loading…', 'sec-slack'),
-      tile('c-req', '⇄', 'Requests', st.requests ? myRequests().length : '–', st.requests ? (inboxRequests().length ? inboxRequests().length + ' untriaged' : 'on you, open') : 'loading…', 'sec-requests'),
-      tile('c-agent', '⚙', 'Agents', st.agents ? ag.length : '–', st.agents ? (bad ? bad + ' failed last run' : 'all ran fine') : 'loading…', 'sec-agents'),
-      tile('c-spark', '✦', 'Moves today', moves, moves ? 'nice momentum' : 'pick one below', 'ideas'));
+    const tiles = [
+      !st.ledger && st.today && st.today.doc ? tile('c-who', '⧗', 'Waiting', (st.today.doc.waiting || []).filter((w) => w && w.id && !handledOf(w.id)).length, 'from the morning brief', 'sec-brief') :
+      tile('c-who', '⧗', 'Waiting', st.ledger ? lq + lfu : '–', st.ledger ? lq + ' question' + (lq === 1 ? '' : 's') + ' · ' + lfu + ' follow-up' + (lfu === 1 ? '' : 's') + ' due' : (st.ledgerErr ? 'ledger unavailable' : ld('ledger')), 'sec-ledger'),
+      tile('c-task', '☰', 'Today', st.tasks ? todayTasks.length : '–', st.tasks ? overdue + ' overdue on the board' : ld('tasks'), 'sec-tasks'),
+      tile('c-mail', '✉', 'Unread', st.inbox ? mail.length : '–', st.inbox ? (vip ? vip + ' from VIPs' : 'most important first') : ld('inbox'), 'sec-inbox'),
+      tile('c-slack', '#', 'Slack', st.slack ? slack.length : '–', st.slack ? dmList().length + ' DMs · ' + mentionList().length + ' mentions' : ld('slack'), 'sec-slack'),
+      tile('c-req', '⇄', 'Requests', st.requests ? myRequests().length : '–', st.requests ? (inboxRequests().length ? inboxRequests().length + ' untriaged' : 'on you, open') : ld('requests'), 'sec-requests'),
+      tile('c-agent', '⚙', 'Agents', st.agents ? ag.length : '–', st.agents ? (bad ? bad + ' failed last run' : 'all ran fine') : ld('agents'), 'sec-agents'),
+      tile('c-spark', '✦', 'Moves today', moves, moves ? 'nice momentum' : 'pick one below', 'ideas')];
+    // Without connectors only the brief's count means anything.
+    $('stats').replaceChildren(...(liveOff ? tiles.slice(0, 1) : tiles));
+    $('stats').style.gridTemplateColumns = liveOff ? 'minmax(0,1fr)' : '';
   }
 
   // ---- The day as a timeline, 08:00 to 19:00: meetings, focus blocks, free gaps, now ----
@@ -656,10 +679,27 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   const dmPepper = (text) => call(S.SL, 'slack_send_message', { channel_id: PEPPER, message: text });
 
   // ---- Reads: watched, so the page keeps itself current ----
-  const unsubs = [];
+  // Every section loads on its own, in parallel, with its own time limit and Retry:
+  // one slow or missing connector never holds up the rest of the page.
+  const SECTION_MS = 9000;
+  const subs = {}, timers = {};
+  function keep(key, ...us) { (subs[key] || []).forEach((u) => { try { u(); } catch (_) {} }); subs[key] = us.filter(Boolean); }
+  const skel = (n) => Array.from({ length: n || 2 }, () => h('div', { class: 'skel' }));
+  // If `loaded()` is still false after SECTION_MS, the section shows why and a Retry for that section only.
+  // The watch stays registered, so data that arrives late still replaces the message.
+  function guard(key, ids, label, src, loaded, retry) {
+    clearTimeout(timers[key]);
+    timers[key] = setTimeout(() => {
+      if (loaded()) return;
+      st.late[key] = true;
+      setSrc(src, 'warn', label + ' did not answer within ' + SECTION_MS / 1000 + ' s');
+      ids.forEach((id) => { const el = $(id); if (el) el.replaceChildren(errBox(label + ' did not answer within ' + SECTION_MS / 1000 + ' seconds. If the page asked you to allow a connector, allow it, then Retry. The rest of the page works without it.', retry)); });
+      if (key === 'cal') { renderDayline(); $('dl-title').textContent = 'Your day · calendar did not load'; }
+      queueMicrotask(renderStats); maybeIdeas();
+    }, SECTION_MS);
+  }
   function watch(server, tool, input, key, onData, onErr, every) {
-    let u;
-    unsubs.push(u = mcp.watchTool(server, tool, input, (ev) => {
+    return mcp.watchTool(server, tool, input, (ev) => {
       if (ev.type === 'data') {
         const at = ev.result.cache ? ev.result.cache.storedAt : Date.now();
         setSrc(key, 'ok', 'Updated ' + ago(at));
@@ -669,13 +709,12 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
         setSrc(key, isDenial(e) ? 'crit' : 'warn', errText(e, server));
         onErr(e, isDenial(e));
       }
-    }, { cache: { staleTime: 60000 }, refetchInterval: every || 300000 }));
-    return u;
+    }, { cache: { staleTime: 60000 }, refetchInterval: every || 300000 });
   }
 
-  function startWatches() {
-    unsubs.splice(0).forEach((u) => u());
-    watch(S.MON, 'get_board_items_page', {
+  function startTasks() {
+    if (!st.tasks) $('tasks').replaceChildren(...skel(3));
+    keep('tasks', watch(S.MON, 'get_board_items_page', {
       boardId: BOARD, limit: 300, includeColumns: true, includeGroup: true, includeSubItems: true, subItemLimit: 25,
       columnIds: [COL.status, COL.deadline, COL.priority, COL.person, COL.calBlock],
       filters: [{ columnId: 'group', operator: 'any_of', compareValue: GROUPS.map((g) => g.id) }],
@@ -689,9 +728,13 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
       // An open drawer in Tasks (a follow-up in progress) is kept: the list re-renders when it closes.
       if (drawerIn('tasks')) st.resortPending = true; else renderTasks();
       renderCheckins(); if (st.ideas.length) renderIdeas(); maybeIdeas(); maybeTriage();
-    }, (e, drop) => { if (drop || !st.tasks) { st.tasks = drop ? null : st.tasks; $('tk-tabs').replaceChildren(); $('tasks').replaceChildren(errBox(errText(e, 'monday'), refreshAll)); } });
+    }, (e, drop) => { if (drop || !st.tasks) { st.tasks = drop ? null : st.tasks; $('tk-tabs').replaceChildren(); $('tasks').replaceChildren(errBox(errText(e, 'monday'), startTasks)); } }));
+    guard('tasks', ['tasks'], 'monday (your tasks)', 'mon', () => !!st.tasks, startTasks);
+  }
 
-    watch(S.MON, 'get_board_items_page', {
+  function startRequests() {
+    if (!st.requests) $('requests').replaceChildren(...skel(2));
+    keep('requests', watch(S.MON, 'get_board_items_page', {
       boardId: RQ.board, limit: 300, includeColumns: true, includeGroup: true,
       columnIds: [RQ.owner, RQ.status, RQ.deadline, RQ.tier, RQ.region, RQ.requester, RQ.domain, RQ.agent],
       filters: [{ columnId: 'group', operator: 'not_any_of', compareValue: [RQ.closed] }],
@@ -702,11 +745,13 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
       }).filter((r) => !RQ.terminal.includes(r.status));
       $('rq-meta').textContent = 'Switchboard · ' + ago(at);
       renderRequests(); maybeIdeas();
-    }, (e, drop) => { if (drop || !st.requests) { st.requests = drop ? null : st.requests; $('rq-tabs').replaceChildren(); $('requests').replaceChildren(errBox(errText(e, 'monday'), refreshAll)); } });
+    }, (e, drop) => { if (drop || !st.requests) { st.requests = drop ? null : st.requests; $('rq-tabs').replaceChildren(); $('requests').replaceChildren(errBox(errText(e, 'monday'), startRequests)); } }));
+    guard('requests', ['requests'], 'monday (requests)', 'mon', () => !!st.requests, startRequests);
+  }
 
-    startLedgerWatch();
-
-    watch(S.GM, 'search_threads', { query: INBOX_Q, pageSize: 30 }, 'gm', (p, at) => {
+  function startInbox() {
+    if (!st.inbox) $('inbox').replaceChildren(...skel(2));
+    keep('inbox', watch(S.GM, 'search_threads', { query: INBOX_Q, pageSize: 30 }, 'gm', (p, at) => {
       st.inbox = (p.threads || []).map((t) => {
         const ms = t.messages || []; const last = ms[ms.length - 1] || {};
         const labels = [...new Set(ms.flatMap((x) => x.labelIds || []))];
@@ -716,77 +761,92 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
         .sort((a, b) => b.imp.score - a.imp.score || String(b.date).localeCompare(String(a.date)));
       $('in-meta').textContent = 'Unread · ' + ago(at);
       renderInbox(); maybeIdeas(); maybeTriage();
-    }, (e, drop) => { if (drop || !st.inbox) { st.inbox = drop ? null : st.inbox; $('inbox').replaceChildren(errBox(errText(e, 'Gmail'), refreshAll)); } });
+    }, (e, drop) => { if (drop || !st.inbox) { st.inbox = drop ? null : st.inbox; $('inbox').replaceChildren(errBox(errText(e, 'Gmail'), startInbox)); } }));
+    guard('inbox', ['inbox'], 'Gmail', 'gm', () => !!st.inbox, startInbox);
+  }
 
-    for (const off of [0, 1]) {
-      watch(S.CAL, 'list_events', { startTime: dayStr(off) + 'T00:00:00', endTime: dayStr(off + 1) + 'T00:00:00', orderBy: 'startTime', pageSize: 60 }, 'cal', (p) => {
-        st.events[off] = (p.events || []).filter((e) => e.status !== 'cancelled' && !(e.attendees || []).some((a) => a.self && a.responseStatus === 'declined'));
-        if (st.day === off) renderDay();
-        if (off === 0) { renderDayline(); renderCheckins(); }
-        renderPrep(); renderSugg();
-        if (st.ideas.length) renderIdeas();
-        maybeIdeas();
-      }, (e, drop) => { if (drop) st.events[off] = null; if (st.day === off && (drop || !st.events[off])) $('day').replaceChildren(errBox(errText(e, 'Google Calendar'), refreshAll)); });
-    }
+  function startCal() {
+    if (!st.events[0]) { $('day').replaceChildren(...skel(2)); $('prep').replaceChildren(...skel(1)); }
+    keep('cal', ...[0, 1].map((off) => watch(S.CAL, 'list_events', { startTime: dayStr(off) + 'T00:00:00', endTime: dayStr(off + 1) + 'T00:00:00', orderBy: 'startTime', pageSize: 60 }, 'cal', (p) => {
+      st.events[off] = (p.events || []).filter((e) => e.status !== 'cancelled' && !(e.attendees || []).some((a) => a.self && a.responseStatus === 'declined'));
+      if (st.day === off) renderDay();
+      if (off === 0) { renderDayline(); renderCheckins(); if (prepDoc() && !$('plan').contains(document.activeElement)) renderPlan(); }
+      renderPrep(); renderSugg();
+      if (st.ideas.length) renderIdeas();
+      maybeIdeas();
+    }, (e, drop) => {
+      if (drop) st.events[off] = null;
+      if (st.day === off && (drop || !st.events[off])) $('day').replaceChildren(errBox(errText(e, 'Google Calendar'), startCal));
+      if (off === 0 && !st.events[0]) { $('prep').replaceChildren(errBox(errText(e, 'Google Calendar'), startCal)); renderDayline(); }
+    })));
+    guard('cal', ['day', 'prep'], 'Google Calendar', 'cal', () => !!st.events[st.day], startCal);
+  }
 
+  function startSlack() {
+    if (!st.slack) $('slack').replaceChildren(...skel(2));
+    const parsed = (p) => typeof p === 'string' ? p : (p.results || '');
     // Slack: DMs and group DMs from the last 2 days; a conversation waits on Ilan when its latest message is someone else's.
-    watch(S.SL, 'slack_search_public_and_private', { filters: 'after:' + dayStr(-3), channel_types: 'im,mpim', sort: 'timestamp', sort_dir: 'desc', limit: 20, include_context: false, response_format: 'detailed' }, 'sl', (p, at) => {
-      st.slack = parseSlack(typeof p === 'string' ? p : (p.results || ''));
+    const dm = watch(S.SL, 'slack_search_public_and_private', { filters: 'after:' + dayStr(-3), channel_types: 'im,mpim', sort: 'timestamp', sort_dir: 'desc', limit: 20, include_context: false, response_format: 'detailed' }, 'sl', (p, at) => {
+      st.slack = parseSlack(parsed(p));
       $('sl-meta').textContent = 'DMs, last 2 days · ' + ago(at);
       renderSlack(); maybeIdeas();
-    }, (e, drop) => { if (drop || !st.slack) { st.slack = drop ? null : st.slack; $('slack').replaceChildren(errBox(errText(e, 'Slack'), refreshAll)); } });
-
+    }, (e, drop) => { if (drop || !st.slack) { st.slack = drop ? null : st.slack; $('slack').replaceChildren(errBox(errText(e, 'Slack'), startSlack)); } });
     // Mentions of Ilan in channels, and Ilan's own channel messages (a mention he replied to in its thread is answered).
     const SL = { sort: 'timestamp', sort_dir: 'desc', limit: 20, include_context: false, response_format: 'detailed', channel_types: 'public_channel,private_channel' };
-    watch(S.SL, 'slack_search_public_and_private', { ...SL, keywords: ['<@' + ME_SLACK + '>'], filters: 'after:' + dayStr(-3) }, 'sl', (p) => {
-      st.mentions = parseSlackRaw(typeof p === 'string' ? p : (p.results || ''));
-      renderSlack(); maybeIdeas();
+    const men = watch(S.SL, 'slack_search_public_and_private', { ...SL, keywords: ['<@' + ME_SLACK + '>'], filters: 'after:' + dayStr(-3) }, 'sl', (p) => {
+      st.mentions = parseSlackRaw(parsed(p)); renderSlack(); maybeIdeas();
+    }, () => { if (!st.mentions) { st.mentions = []; renderSlack(); } });
+    const mine = watch(S.SL, 'slack_search_public_and_private', { ...SL, filters: 'from:<@' + ME_SLACK + '> after:' + dayStr(-3) }, 'sl', (p) => {
+      st.mine = parseSlackRaw(parsed(p)); renderSlack();
     }, () => {});
-    watch(S.SL, 'slack_search_public_and_private', { ...SL, filters: 'from:<@' + ME_SLACK + '> after:' + dayStr(-3) }, 'sl', (p) => {
-      st.mine = parseSlackRaw(typeof p === 'string' ? p : (p.results || ''));
-      renderSlack();
-    }, () => {});
-    startChannelWatch();
-
     // Messages Ilan reacted 📥 to that the collector has not filed yet (no ✅, not a 📌 task).
-    watch(S.SL, 'slack_search_public_and_private', { sort: 'timestamp', sort_dir: 'desc', limit: 20, include_context: false, response_format: 'detailed', include_bots: true,
+    const col = watch(S.SL, 'slack_search_public_and_private', { sort: 'timestamp', sort_dir: 'desc', limit: 20, include_context: false, response_format: 'detailed', include_bots: true,
       channel_types: 'public_channel,private_channel,mpim,im', filters: 'hasmy::inbox_tray: -hasmy::pushpin: -hasmy::white_check_mark: after:' + dayStr(-3) }, 'sl', (p) => {
-      st.collect = parseSlackRaw(typeof p === 'string' ? p : (p.results || ''));
-      renderCollector();
+      st.collect = parseSlackRaw(parsed(p)); renderCollector();
     }, () => { st.collect = null; renderCollector(); });
+    keep('slack', dm, men, mine, col);
+    startChannelWatch();
+    guard('slack', ['slack'], 'Slack', 'sl', () => !!(st.slTab === 'dm' ? st.slack : st.slTab === 'mention' ? st.mentions : st.chan), startSlack);
+  }
 
-    // list_triggers pages are size-capped: a long page comes back as JSON text followed by a "note: ..." line,
-    // so parse defensively and follow next_cursor until every routine is in.
-    const trigPage = (p) => {
-      if (p && typeof p === 'object' && !Array.isArray(p)) return p;
-      const txt = String(p || ''), end = txt.lastIndexOf('}');
-      try { return JSON.parse(txt.slice(txt.indexOf('{'), end + 1)); } catch (_) { return { data: [] }; }
-    };
-    const agDiag = (msg) => { const o = $('ag-diag-out'); if (o) o.textContent = new Date().toLocaleTimeString() + ' · ' + msg; };
-    // Claude Code Remote is read with plain calls, not a watch: the watch never answered for this connector.
-    // Each page is small (limit 10) so it stays under the size cap; follow next_cursor; give up after 25 s per call.
-    const withTimeout = (pr, ms) => Promise.race([pr, new Promise((_, rej) => setTimeout(() => rej({ code: 'timeout', message: 'No answer in ' + (ms / 1000) + ' s' }), ms))]);
-    async function loadAgents() {
-      try {
-        agDiag('Calling list_triggers…');
-        let pg = trigPage(await withTimeout(call(S.CCR, 'list_triggers', { enabled: true, limit: 10 }), 25000)), all = (pg.data || []).slice(), guard = 0;
-        while (pg.has_more && pg.next_cursor && guard++ < 15) {
-          pg = trigPage(await withTimeout(call(S.CCR, 'list_triggers', { enabled: true, limit: 10, cursor: pg.next_cursor }), 25000));
-          all = all.concat(pg.data || []);
-        }
-        st.agents = all.filter((t) => /^Agent:/i.test(t.name || '')).sort((x, y) => String(x.next_run_at).localeCompare(String(y.next_run_at)));
-        const at = Date.now();
-        setSrc('ag', 'ok', 'Updated ' + ago(at));
-        $('ag-meta').textContent = st.agents.length + ' on schedule · ' + ago(at);
-        renderAgents(); renderStats();
-        agDiag('OK: ' + all.length + ' routines read, ' + st.agents.length + ' named "Agent:".');
-      } catch (e) {
-        agDiag('Error: ' + ((e && e.code) || '?') + ' · ' + ((e && e.message) || JSON.stringify(e)));
-        setSrc('ag', isDenial(e) ? 'crit' : 'warn', errText(e, S.CCR));
-        if (!st.agents || isDenial(e)) { st.agents = null; $('agents').replaceChildren(errBox(errText(e, S.CCR), loadAgents)); }
+  // list_triggers pages are size-capped: a long page comes back as JSON text followed by a "note: ..." line,
+  // so parse defensively and follow next_cursor until every routine is in.
+  const trigPage = (p) => {
+    if (p && typeof p === 'object' && !Array.isArray(p)) return p;
+    const txt = String(p || ''), end = txt.lastIndexOf('}');
+    try { return JSON.parse(txt.slice(txt.indexOf('{'), end + 1)); } catch (_) { return { data: [] }; }
+  };
+  const agDiag = (msg) => { const o = $('ag-diag-out'); if (o) o.textContent = new Date().toLocaleTimeString() + ' · ' + msg; };
+  // Claude Code Remote is read with plain calls, not a watch: the watch never answered for this connector.
+  // Each page is small (limit 10) so it stays under the size cap; follow next_cursor; give up after 10 s per call.
+  const withTimeout = (pr, ms) => Promise.race([pr, new Promise((_, rej) => setTimeout(() => rej({ code: 'timeout', message: 'No answer in ' + (ms / 1000) + ' s' }), ms))]);
+  async function loadAgents() {
+    if (!st.agents) $('agents').replaceChildren(...skel(1));
+    try {
+      agDiag('Calling list_triggers…');
+      let pg = trigPage(await withTimeout(call(S.CCR, 'list_triggers', { enabled: true, limit: 10 }), 10000)), all = (pg.data || []).slice(), guardN = 0;
+      while (pg.has_more && pg.next_cursor && guardN++ < 15) {
+        pg = trigPage(await withTimeout(call(S.CCR, 'list_triggers', { enabled: true, limit: 10, cursor: pg.next_cursor }), 10000));
+        all = all.concat(pg.data || []);
       }
+      st.agents = all.filter((t) => /^Agent:/i.test(t.name || '')).sort((x, y) => String(x.next_run_at).localeCompare(String(y.next_run_at)));
+      const at = Date.now();
+      setSrc('ag', 'ok', 'Updated ' + ago(at));
+      $('ag-meta').textContent = st.agents.length + ' on schedule · ' + ago(at);
+      renderAgents(); renderStats();
+      agDiag('OK: ' + all.length + ' routines read, ' + st.agents.length + ' named "Agent:".');
+    } catch (e) {
+      agDiag('Error: ' + ((e && e.code) || '?') + ' · ' + ((e && e.message) || JSON.stringify(e)));
+      const msg = e && e.code === 'timeout' ? 'Claude Code Remote did not answer within 10 seconds. The rest of the page works without it.' : errText(e, S.CCR);
+      setSrc('ag', isDenial(e) ? 'crit' : 'warn', msg);
+      if (!st.agents || isDenial(e)) { st.agents = null; st.late.agents = true; $('agents').replaceChildren(errBox(msg, loadAgents)); }
+      renderStats();
     }
-    loadAgents();
+  }
+
+  function startWatches() {
+    // All in parallel; none waits for another.
+    startTasks(); startRequests(); startLedgerWatch(); startInbox(); startCal(); startSlack(); loadAgents();
     clearInterval(window.__agTimer); window.__agTimer = setInterval(loadAgents, 600000);
   }
 
@@ -801,6 +861,8 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   });
 
   async function refreshAll() {
+    if (!mcp) { toast(liveOff ? 'Live sources are not available in this view. Reload the page to try again.' : 'Still connecting…'); return; }
+    st.late = {};
     try { await mcp.invalidate(); } catch (_) { /* nothing cached; the watches refetch anyway */ }
     startWatches(); toast('Refreshing…');
   }
@@ -1001,8 +1063,8 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   const triKey = (m) => m.id + ':' + m.count;
   function maybeTriage() {
     clearTimeout(triTimer);
-    if (!st.inbox) return;
-    triTimer = setTimeout(() => triage(false), st.tasks && st.requests ? 200 : 6000);
+    if (!st.inbox || !sample) return;   // Claude triage runs after the inbox has rendered, never before
+    triTimer = setTimeout(() => triage(false), st.tasks && st.requests ? 2500 : 7000);
   }
   function workContext(limit) {
     return {
@@ -1015,7 +1077,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     };
   }
   async function triage(force) {
-    if (!sample || triBusy || !st.inbox) return;
+    if (!sample || triBusy || !st.inbox || liveOff) return;
     const list = st.inbox.filter((m) => m.unread && !readHere[m.id]);
     const todo = list.filter((m) => force || !st.triage[triKey(m)]);
     if (!todo.length) { $('in-tri').hidden = !sample; return; }
@@ -1067,7 +1129,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
           h('span', { class: 'd', dir: 'auto' }, h('b', {}, nameOf(m.from)), ' — ', m.snippet)),
         triBlock(tr, () => row, 'mailtask', m),
         h('div', { class: 'acts' },
-          h('button', { class: 'sm ' + (tr && !tr.reply ? '' : 'spark'), title: 'Reply with a suggested draft from the thread', onclick: () => openDrawer(row, 'reply', m, { how: tr && tr.how || '' }) }, tr && tr.reply ? '↩ Reply ✦' : '↩ Reply'),
+          h('button', { class: 'sm pri', title: 'Claude reads the thread and suggests a reply. It is saved to Gmail Drafts, never sent.', onclick: () => openDrawer(row, 'reply', m, { how: tr && tr.how || '' }) }, sample ? '✦ Suggest reply' : '↩ Draft reply'),
           h('button', { class: 'sm', onclick: () => openDrawer(row, 'mailtask', m) }, '→ Make it a task'),
           h('button', { class: 'sm', onclick: () => openDrawer(row, 'note', { kind: 'mail', ...m }) }, '✎ My update'),
           h('button', { class: 'sm', onclick: () => openDrawer(row, 'followup', { kind: 'mail', ...m }) }, '🔁 Pepper follow-up'),
@@ -1117,12 +1179,13 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   let chanUnsub = null;
   function startChannelWatch() {
     if (chanUnsub) { chanUnsub(); chanUnsub = null; }
+    if (!mcp) return;
     if (!chosenChans.length) { st.chan = []; renderSlack(); return; }
     const filters = chosenChans.map((c) => 'in:<#' + CHANNELS[c] + '>').join(' ') + ' after:' + dayStr(-2);
     chanUnsub = watch(S.SL, 'slack_search_public_and_private', { sort: 'timestamp', sort_dir: 'desc', limit: 20, include_context: false, response_format: 'detailed', channel_types: 'public_channel,private_channel', filters }, 'sl', (p) => {
       st.chan = parseSlackRaw(typeof p === 'string' ? p : (p.results || ''));
       renderSlack();
-    }, () => {});
+    }, (e) => { if (!st.chan && st.slTab === 'chan') $('slack').replaceChildren(errBox(errText(e, 'Slack'), startChannelWatch)); });
   }
   const HANDLED_KEY = 'cc-slack-handled';
   const handled = (() => { try { const o = JSON.parse(localStorage.getItem(HANDLED_KEY) || '{}'); const cut = Date.now() - 4 * 864e5; return Object.fromEntries(Object.entries(o).filter(([, t]) => t > cut)); } catch (_) { return {}; } })();
@@ -1132,13 +1195,13 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   const SLTRI_KEY = 'cc-sltriage';
   st.sltriage = (() => { try { const o = JSON.parse(localStorage.getItem(SLTRI_KEY) || '{}'); const cut = Date.now() - 2 * 864e5; return Object.fromEntries(Object.entries(o).filter(([, v]) => v && v.at > cut)); } catch (_) { return {}; } })();
   let slTriBusy = false, slTriTimer = null, slTriNote = '';
-  function maybeSlTriage() { clearTimeout(slTriTimer); slTriTimer = setTimeout(() => slTriage(false), st.tasks && st.requests ? 1200 : 6000); }
+  function maybeSlTriage() { clearTimeout(slTriTimer); if (!sample) return; slTriTimer = setTimeout(() => slTriage(false), st.tasks && st.requests ? 3500 : 7500); }
   const slText = (m) => m.text.replace(/<@U[A-Z0-9]+\|([^>]+)>/g, '@$1').replace(/<@U[A-Z0-9]+>/g, (x) => x.includes(ME_SLACK) ? '@Ilan' : '@someone').replace(/&amp;/g, '&');
   async function slTriage(force) {
-    if (!sample || slTriBusy) return;
+    if (!sample || slTriBusy || liveOff) return;
     const all = [...dmList(), ...mentionList(), ...chanList()];
     const todo = all.filter((m) => force || !st.sltriage[m.id]).slice(0, 30);
-    if (!todo.length) { $('sl-tri').hidden = false; return; }
+    if (!todo.length) { $('sl-tri').hidden = !st.slack; return; }
     slTriBusy = true; $('sl-tri').hidden = true; slTriNote = '✦ Prioritizing ' + todo.length + ' messages against your board…'; $('sl-meta').textContent = slTriNote;
     const msgs = todo.map((m) => ({ ref: m.id, from: m.from, where: m.src === 'dm' ? 'DM to Ilan' : m.src === 'mention' ? '#' + m.channelName + ', mentions Ilan' : '#' + m.channelName + ' (channel he follows, not addressed to him)', in_thread: !!m.thread, text: slText(m).slice(0, 500), time: m.time }));
     const prompt =
@@ -1176,6 +1239,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     const rel = relatedText(tr).map((x) => x.replace(/ \(.*$/, ''));
     return h('div', { class: 'tri' },
       h('div', { class: 'w', dir: 'auto' }, h('b', {}, '✦ '), tr.why, rel.length ? ' · Linked: ' + rel.join(', ') : ''),
+      tr.reply && tr.how && h('div', { class: 'w', dir: 'auto' }, h('b', {}, '↩ '), 'Reply: ' + tr.how),
       tr.tasks.length > 0 && h('div', { class: 'dtasks' }, tr.tasks.map((t) => h('button', { class: 'sm', dir: 'auto', title: 'Send to Pepper as a task', onclick: () => openDrawer(rowOf(), kind, obj, { task: t }) }, '+ ' + t.title + (t.due ? ' · ' + ddmm(t.due) : '')))));
   }
   function renderSlack() {
@@ -1207,7 +1271,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
           h('span', { class: 'd', dir: 'auto' }, m.text.replace(/<@U[A-Z0-9]+\|([^>]+)>/g, '@$1').replace(/&amp;/g, '&').slice(0, 280))),
         triBlock(tr, () => row, 'slacktask', m),
         h('div', { class: 'acts' },
-          h('button', { class: 'sm ' + (tr && !tr.reply ? '' : 'spark'), title: 'Reply with a suggested draft from the conversation', onclick: () => openDrawer(row, 'slackreply', m, { how: tr && tr.how || '' }) }, tr && tr.reply ? '↩ Reply ✦' : '↩ Reply'),
+          h('button', { class: 'sm pri', title: 'Claude reads the conversation and suggests a reply. Internal: send after you confirm. Outside people: draft only.', onclick: () => openDrawer(row, 'slackreply', m, { how: tr && tr.how || '' }) }, sample ? '✦ Suggest reply' : '↩ Reply'),
           h('button', { class: 'sm', onclick: () => openDrawer(row, 'slacktask', m) }, '→ Make it a task'),
           h('button', { class: 'sm', onclick: () => openDrawer(row, 'note', { kind: 'slack', ...m }) }, '✎ My update'),
           h('button', { class: 'sm', onclick: () => openDrawer(row, 'followup', { kind: 'slack', ...m }) }, '🔁 Pepper follow-up'),
@@ -1221,7 +1285,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     const evs = st.events[st.day];
     $('day-h').textContent = st.day ? 'Tomorrow' : 'Today';
     $('day-meta').textContent = fmt(new Date(Date.now() + st.day * 864e5), { weekday: 'short', day: '2-digit', month: '2-digit' });
-    if (!evs) { $('day').replaceChildren(h('div', { class: 'skel' })); return; }
+    if (!evs) { $('day').replaceChildren(liveOff ? h('div', { class: 'unav' }, 'Meetings come from Google Calendar. Not available in this view.') : st.late.cal ? errBox('Google Calendar did not answer. The rest of the page works without it.', startCal) : h('div', { class: 'skel' })); return; }
     const allDay = evs.filter((e) => e.start && e.start.date && !e.start.dateTime);
     const timed = evs.filter((e) => e.start && e.start.dateTime);
     const now = Date.now(), kids = [];
@@ -1298,6 +1362,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   let ledgerUnsub = null;
   function startLedgerWatch() {
     if (ledgerUnsub) { try { ledgerUnsub(); } catch (_) {} ledgerUnsub = null; }
+    if (!st.ledger) $('ledger').replaceChildren(...skel(2));
     ledgerUnsub = watch(S.MON, 'get_board_items_page', {
       boardId: LED.board, limit: LED.limit, includeColumns: true, includeGroup: false,
       columnIds: [LED.type, LED.state, LED.surface, LED.actor, LED.topic, LED.people, LED.audience, LED.link, LED.key, LED.when],
@@ -1315,17 +1380,18 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
       const capped = p.pagination && p.pagination.has_more;
       $('led-meta').textContent = st.ledger.length + ' open · ' + ago(at) + (capped ? ' · newest ' + LED.limit + ' rows read' : '');
       if (drawerIn('ledger')) st.resortPending = true; else renderLedger();
-      renderLondon(); renderPrep(); if (!drawerIn('sugg')) renderSugg(); queueMicrotask(renderStats);
+      renderPrep(); if (!drawerIn('sugg')) renderSugg(); queueMicrotask(renderStats);
     }, (e, drop) => {
       if (drop || !st.ledger) {
         st.ledger = drop ? null : st.ledger; st.ledgerErr = errText(e, 'monday');
         $('led-tabs').replaceChildren(); $('led-meta').textContent = '';
         $('ledger').replaceChildren(errBox('Could not read the Shared Memory ledger. ' + st.ledgerErr, retryLedger));
-        renderLondon(); queueMicrotask(renderStats);
+        queueMicrotask(renderStats);
       }
     });
+    guard('ledger', ['ledger'], 'monday (Shared Memory ledger)', 'mon', () => !!st.ledger, retryLedger);
   }
-  function retryLedger() { $('ledger').replaceChildren(h('div', { class: 'skel' })); mcp.invalidate(S.MON, 'get_board_items_page').catch(() => {}).finally(startLedgerWatch); }
+  function retryLedger() { $('ledger').replaceChildren(h('div', { class: 'skel' })); startLedgerWatch(); }
 
   function renderLedger() {
     if (!st.ledger) return;
@@ -1355,28 +1421,6 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
         h('button', { class: 'sm', type: 'button', onclick: () => openDrawer(row, 'ledgerdone', r) }, '✓ Done / answered'),
         tab === 'w' && h('button', { class: 'sm', type: 'button', onclick: () => openDrawer(row, 'ledgersnooze', r) }, '⏭ Snooze fu +1d')));
     return row;
-  }
-
-  // ---- 🇬🇧 Elevate London: countdown, the London rows on the ledger and their nearest follow-ups. Hidden after 25.11. ----
-  function renderLondon() {
-    const sec = $('sec-london'); if (!sec) return;
-    const t0 = today();
-    if (t0 > LONDON.hideAfter) { sec.hidden = true; return; }
-    sec.hidden = false;
-    const n = dayDiff(LONDON.date, t0), dayName = fmt(new Date(LONDON.date + 'T12:00:00Z'), { weekday: 'short', day: 'numeric', month: 'short' });
-    const big = n > 0 ? 'T-' + n : n === 0 ? 'Today' : 'T+' + (-n);
-    const sub = n > 1 ? n + ' days to Elevate London · ' + dayName : n === 1 ? 'Tomorrow · ' + dayName : n === 0 ? 'Elevate London is today' : 'Wrap-up: follow-ups and thank-yous';
-    const rows = (st.ledger || []).filter((r) => /^london/i.test(r.topic.trim()));
-    const fus = rows.filter((r) => r.fu).sort((a, b) => a.fu.localeCompare(b.fu)).slice(0, 3);
-    $('london').replaceChildren(
-      h('div', { class: 'ldn-top' }, h('span', { class: 'ldn-t' }, big),
-        h('div', {}, h('div', { style: 'font-weight:600' }, sub),
-          h('div', { class: 'hint' }, st.ledger ? rows.length + ' open London item' + (rows.length === 1 ? '' : 's') + ' on the ledger' : st.ledgerErr ? 'Ledger unavailable. ' + st.ledgerErr : 'Reading the ledger…'))),
-      fus.length ? h('ul', {}, fus.map((r) => h('li', {}, h('span', { class: 'w' }, ddmm(r.fu)),
-        h('span', { dir: 'auto' }, r.link ? h('a', { href: r.link, target: '_blank', rel: 'noopener' }, r.name) : r.name,
-          r.fu < t0 ? h('span', { class: 'pill crit' }, 'due') : r.fu === t0 ? h('span', { class: 'pill warn' }, 'today') : null))))
-        : st.ledger ? h('span', { class: 'hint' }, 'No follow-up dates on the open London items.') : null,
-      h('div', { style: 'display:flex;gap:8px;flex-wrap:wrap' }, h('a', { class: 'btnl', href: LONDON.brief, target: '_blank', rel: 'noopener' }, '📄 London brief ↗')));
   }
 
   // ---- 🗓️ Suggested blocks: reply, follow-up and focus time from the ledger, placed in real free gaps (R-26) ----
@@ -1500,7 +1544,6 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   const VIP_RX = new RegExp(VIPS.map((v) => v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'i');
   const EXT_CHAN_RX = /^ext|[-_]ext\b|agenc|connect|shared|partner|vendor/i;
   const isMondayMail = (e) => /@monday\.com$/i.test(emailOf(e));
-  const YUVAL = 'yuvalap@monday.com';   // R-33: cc on Elevate London email
   function gmailThreadFromLink(url) {
     url = String(url || ''); if (!/mail\.google\.com/.test(url)) return '';
     let m = url.match(/thread-f:(\d{6,})/);
@@ -1533,7 +1576,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     }
     return null;
   }
-  const replyBtn = (row, kind, o, extra) => { const t = replyTarget(kind, o); return t && h('button', { class: 'sm spark', type: 'button', title: 'Reply with a suggested draft from the conversation', onclick: () => openDrawer(row, 'ureply', t, extra || {}) }, '↩ Reply'); };
+  const replyBtn = (row, kind, o, extra) => { const t = replyTarget(kind, o); return t && h('button', { class: 'sm spark', type: 'button', title: 'Reply with a suggested draft from the conversation', onclick: () => openDrawer(row, 'ureply', t, extra || {}) }, sample ? '✦ Suggest reply' : '↩ Reply'); };
   // Open ledger rows about the same person or topic: context the reply should not contradict.
   function relatedLoops(t) {
     const names = String(t.who || '').toLowerCase().split(/[,;/&|+\s]+/).filter((w) => w.length >= 3);
@@ -1543,17 +1586,17 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   const addWorkdays = (s, n) => { let d = s; while (n > 0) { d = addDays(d, 1); const w = new Date(d + 'T12:00:00Z').getUTCDay(); if (w !== 5 && w !== 6) n--; } return d; };   // Sun-Thu week
   const splitEmails = (s) => [...new Set(String(s || '').split(/[,;\s]+/).map((x) => emailOf(x).toLowerCase()).filter(Boolean))];
   const cutQuote = (txt) => String(txt || '').split(/\n\s*On .{0,120}wrote:|\n\s*בתאריך .{0,120}כתב|\n-{2,}\s*Original Message|\n\s*From: .*\n\s*Sent: /)[0].replace(/\n{3,}/g, '\n\n').trim();
-  function replyRules(surface, ext, london) {
+  function replyRules(surface, ext) {
     return [
       'You draft a reply for Ilan Manassen, Senior Communications Manager at monday.com. Follow every rule:',
       '1. Write in the language of the conversation: a Hebrew thread gets a Hebrew reply. In Hebrew write "מאנדיי" for monday.com, and spell Adaya as "עדיה".',
       '2. Open with a short how-are-you line to the person (R-32), then get to the point. Warm, concise, in Ilan\'s own voice.',
       '3. Answer exactly what the latest message asks. When it helps, propose one concrete next step with a date or time (free slots are in WORK).',
       '4. Never commit to a budget, price, approval, contract term or decision. If the conversation asks Ilan to decide or approve something, write a holding reply (acknowledge, say when he will come back) and set decision_needed to true.',
-      ext ? '5. The other side is EXTERNAL (outside monday.com). Never reveal internal considerations: no budgets or internal numbers beyond what they already said, no internal debates or approvals, no other vendors or their prices, no mention of boards, notes or agents.'
+      ext ? '5. The other side is EXTERNAL (outside monday.com). Never reveal internal considerations: no budgets or internal numbers beyond what they already said, no internal debates or approvals, no other vendors or their prices, no mention of boards, notes or agents, and never mention reserve duty (R-33).'
         : '5. The other side is internal (monday.com colleagues). Be direct, but still never decide budgets or approvals for Ilan.',
-      '6. Never invent facts, dates, numbers or links. Put anything unknown in [brackets].',
-      surface === 'gmail' ? '7. Email: plain text body only, no subject line, no markdown. Sign off "Ilan".' + (london ? ' Yuval is cc\'d (Elevate London); do not mention it.' : '')
+      '6. Never invent facts, dates, numbers or links. Put anything unknown in [brackets]. Never cc or tag Yuval Apeloig (R-33).',
+      surface === 'gmail' ? '7. Email: plain text body only, no subject line, no markdown. Sign off "Ilan".'
         : surface === 'slack' ? '7. Slack: short and natural like a Slack message, plain text, no sign-off.'
         : '7. monday update: 2-5 short lines, plain text, no markdown, no sign-off.',
       'Reply with ONLY a JSON object: {"short": the short version (2-4 lines); "full": a fuller version (a few more lines, same rules); "decision_needed": true or false; "decision": what Ilan must decide, in English, or ""; "asks_question": true if the reply asks the other side for something; "language": "he", "en" or another code}.',
@@ -1563,7 +1606,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     await call(S.MON, 'change_item_column_values', { boardId: LED.board, itemId: Number(r.id), columnValues: JSON.stringify({ [LED.state]: { label: 'Closed' } }) });
     st.doneIds.add(r.id); st.ledger = (st.ledger || []).filter((x) => x.id !== r.id);
     mcp.invalidate(S.MON, 'get_board_items_page').catch(() => {});
-    queueMicrotask(() => { renderLondon(); renderStats(); if (drawerIn('ledger') || drawerIn('prep')) st.resortPending = true; else { renderLedger(); renderPrep(); } });
+    queueMicrotask(() => { renderStats(); if (drawerIn('ledger') || drawerIn('prep')) st.resortPending = true; else { renderLedger(); renderPrep(); } });
   }
   // A new "Waiting on" row on the ledger after Ilan asked something: follow up in 1 working day (internal) or 2 (external).
   async function trackFollowup(t, ext) {
@@ -2030,7 +2073,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     // ↩ Reply (Gmail, Slack or monday): read the conversation, suggest a short and a fuller reply, then draft, send or post on click.
     ureply(d, t, { say, busy, close, out, preset }) {
       if (!t) { d.append(h('div', { class: 'hint' }, 'This item has no Gmail, Slack or monday link to reply in. Open it instead.'), h('div', { class: 'line' }, close)); return; }
-      const c = { text: '', external: !!t.external, lastMsgId: '', subject: '', updates: [], asks: false, london: /^london/i.test((t.ledger && t.ledger.topic) || '') };
+      const c = { text: '', external: !!t.external, lastMsgId: '', subject: '', updates: [], asks: false };
       const flag = h('div', { class: 'flag', role: 'note', hidden: true });
       const where = h('div', { class: 'hint', dir: 'auto' }, { gmail: 'Email', slack: 'Slack', monday: 'monday update' }[t.surface] + (t.title ? ' · ' + t.title.slice(0, 90) : ''));
       const status = h('div', { class: 'hint' }, 'Reading the conversation…');
@@ -2063,11 +2106,9 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
           pool.delete(ME_EMAIL); pool.delete(toAddr);
           c.subject = decode(ms[0].subject || last.subject || t.title || '');
           c.external = c.external || [toAddr, ...pool].some((e) => e && !isMondayMail(e));
-          c.london = c.london || /london/i.test(c.subject);
-          if (c.london) pool.add(YUVAL);
           toIn.value = toAddr; ccIn.value = [...pool].join(', '); subj.value = /^re:/i.test(c.subject) ? c.subject : 'Re: ' + c.subject;
           c.text = ms.slice(-6).map((x) => `From: ${x.sender}\nTo: ${(x.toRecipients || []).join(', ')}${(x.ccRecipients || []).length ? '\nCc: ' + x.ccRecipients.join(', ') : ''}\nDate: ${x.date}\n\n${cutQuote(x.plaintextBody || decode(x.snippet)).slice(0, 2500)}`).join('\n\n---\n\n').slice(-10000);
-          return 'Read ' + ms.length + ' message' + (ms.length > 1 ? 's' : '') + (c.external ? ' · external thread' : '') + (c.london ? ' · cc Yuval (R-33)' : '');
+          return 'Read ' + ms.length + ' message' + (ms.length > 1 ? 's' : '') + (c.external ? ' · external thread' : '');
         }
         if (t.surface === 'slack') {
           const p = t.thread ? await call(S.SL, 'slack_read_thread', { channel_id: t.channel, message_ts: t.thread, limit: 30, response_format: 'concise' })
@@ -2086,7 +2127,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
         if (!sample) return;
         regen.disabled = true; regen.textContent = '✦ Writing…'; if (!ta.value) ta.placeholder = '✦ Writing two versions…';
         const loops = relatedLoops(t);
-        const prompt = replyRules(t.surface, c.external, c.london) +
+        const prompt = replyRules(t.surface, c.external) +
           '\n\nWHAT THIS IS:\n' + ctxFacts() +
           '\n\nCONVERSATION (oldest first):\n' + (c.text || '(could not be read; use what is known)') +
           (loops.length ? '\n\nOTHER OPEN LOOPS WITH THEM (do not contradict):\n' + loops.map((r) => `- ${r.type}: ${r.name}${r.fu ? ' (follow-up ' + ddmm(r.fu) + ')' : ''}`).join('\n') : '') +
@@ -2317,7 +2358,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
         catch (e) { say('Not closed. ' + errText(e, 'monday'), false); busy(go, false, 'Retry'); return; }
         st.doneIds.add(r.id); st.ledger = (st.ledger || []).filter((x) => x.id !== r.id);
         toast('Closed on the ledger: ' + r.name.slice(0, 60));
-        d.remove(); st.openDrawer = null; renderLedger(); renderLondon(); renderSugg(); renderPrep(); renderStats();
+        d.remove(); st.openDrawer = null; renderLedger(); renderSugg(); renderPrep(); renderStats();
         mcp.invalidate(S.MON, 'get_board_items_page').catch(() => {});
       };
       d.append(h('div', { class: 'hint' }, 'Sets State to Closed on this Shared Memory row. Nothing else changes and nothing is sent.'), h('div', { class: 'line' }, go, close), out);
@@ -2339,7 +2380,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
         catch (e) { say('Not moved. ' + errText(e, 'monday'), false); busy(go, false, 'Retry'); return; }
         r.key = key; r.fu = date.value;
         toast('Follow-up moved to ' + ddmm(date.value) + '.');
-        d.remove(); st.openDrawer = null; renderLedger(); renderLondon(); renderSugg(); renderStats();
+        d.remove(); st.openDrawer = null; renderLedger(); renderSugg(); renderStats();
         mcp.invalidate(S.MON, 'get_board_items_page').catch(() => {});
       };
       d.append(h('div', { class: 'hint' }, r.fu ? 'Follow-up is ' + ddmm(r.fu) + (r.fu < t0 ? ' (overdue, so +1 day counts from today)' : '') + '. Only the fu:DD.MM part of the dedupe key changes.' : 'No follow-up date yet: one is added at the end of the dedupe key.'),
@@ -2414,8 +2455,17 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     maybePlan(); wakeSnoozed();
     if (ideasRan) return;
     clearTimeout(ideaTimer);
+    if (!sampleReady) return;                                   // use('sample') calls back here once it answers
+    if (!sample) { $('ideas').replaceChildren(h('div', { class: 'unav' }, 'Claude suggestions are not available in this view. Everything else works.')); return; }
+    if (liveOff) { $('ideas').replaceChildren(h('div', { class: 'unav' }, 'Claude’s next moves read your board, inbox and calendar, which are not available in this view.')); return; }
+    if (!st.tasks && !st.inbox && st.late.tasks && st.late.inbox) { $('ideas').replaceChildren(h('div', { class: 'unav' }, 'Claude’s next moves start once your board or inbox loads.', h('button', { class: 'sm', type: 'button', onclick: refreshAll }, 'Retry'))); return; }
+    // Deferred: the heavy Claude call starts only after the data on screen has rendered.
     const ready = st.tasks && st.inbox && st.events[0];
-    ideaTimer = setTimeout(() => { if (!ideasRan && (st.tasks || st.inbox)) { ideasRan = true; getIdeas(false); } }, ready ? 300 : 9000);
+    ideaTimer = setTimeout(() => {
+      if (ideasRan) return;
+      if (st.tasks || st.inbox) { ideasRan = true; getIdeas(false); }
+      else if (st.late.tasks && st.late.inbox) $('ideas').replaceChildren(h('div', { class: 'unav' }, 'Claude’s next moves start once your board or inbox loads.', h('button', { class: 'sm', type: 'button', onclick: refreshAll }, 'Retry')));
+    }, ready ? 1500 : 9500);
   }
   function maybeMoreAfterAction() { if (ideasRan && !ideasBusy && liveIdeas().length < 2) getIdeas(true); }
 
@@ -2759,8 +2809,23 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     if (prepDoc()) { renderPlan(); return; }
     if (st.plan || planBusy) { if (st.plan) renderPlan(); return; }
     clearTimeout(planTimer);
+    if (liveOff) { planFallback(); return; }
+    if (!sampleReady) return;
     const ready = st.tasks && st.inbox && st.events[0] && st.requests;
-    planTimer = setTimeout(() => { if (!st.plan && st.tasks && st.events[0]) getPlan(false); }, ready ? 400 : 10000);
+    planTimer = setTimeout(() => {
+      if (st.plan || prepDoc()) return;
+      if (st.tasks && st.events[0]) getPlan(false);
+      else if (st.late.tasks || st.late.cal) planFallback();
+    }, ready ? 2000 : 10000);
+  }
+  // No prepared plan and no live ranking: say so instead of spinning.
+  function planFallback() {
+    if (prepDoc() || st.plan) return;
+    const why = st.prep.state === 'loading' ? 'Reading today’s prepared plan…'
+      : liveOff ? 'No prepared plan for today yet' + (db ? '' : ' (the page’s data is not available in this view)') + ', and live ranking needs your connectors.'
+      : 'No prepared plan for today, and your tasks or calendar did not load, so the day could not be ranked.';
+    $('plan').replaceChildren(h('div', { class: 'unav' }, why, !liveOff && h('button', { class: 'sm', type: 'button', onclick: refreshAll }, 'Retry')));
+    $('plan-meta').textContent = '';
   }
   async function getPlan(force) {
     if (!force && prepDoc()) { renderPlan(); return; }
@@ -2843,7 +2908,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
 
   // ---- Prepared plan: plans/<YYYY-MM-DD> in the page's db, written each morning by an agent (owner only). ----
   // With no doc for today the live ranking above runs exactly as before.
-  st.prep = { state: 'none', doc: null }; st.prepEdit = {}; st.prepLocal = {}; st.prepBook = {}; st.prepSel = {};
+  st.prep = { state: 'none', doc: null }; st.prepEdit = {}; st.prepLocal = {}; st.prepBook = {}; st.prepSel = {}; st.prepMove = {};
   let prepUnsub = null, prepDay = '', prepBooking = false, prepSave = Promise.resolve();
   const prepDoc = () => (st.prep && st.prep.doc && Array.isArray(st.prep.doc.blocks) ? st.prep.doc : null);
   const pv = (b) => ({ ...b, ...(st.prepEdit[b.id] || {}), ...(st.prepLocal[b.id] || {}) });
@@ -2853,7 +2918,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     const day = today(); if (prepUnsub && prepDay === day) return;
     if (prepUnsub) { try { prepUnsub(); } catch (_) {} prepUnsub = null; }
     const had = !!prepDoc();
-    prepDay = day; st.prep = { state: 'loading', doc: null }; st.prepEdit = {}; st.prepLocal = {}; st.prepBook = {}; st.prepSel = {};
+    prepDay = day; st.prep = { state: 'loading', doc: null }; st.prepEdit = {}; st.prepLocal = {}; st.prepBook = {}; st.prepSel = {}; st.prepMove = {};
     if (had) { $('plan').replaceChildren(h('div', { class: 'thinking' }, 'Reading today’s plan…')); maybePlan(); }
     try {
       prepUnsub = db.doc('plans/' + day).onSnapshot((snap) => {
@@ -2862,7 +2927,8 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
         if (!snap.exists) {
           if (snap.metadata && snap.metadata.fromCache) return;
           st.prep = { state: 'missing', doc: null };
-          if (was) { $('plan').replaceChildren(h('div', { class: 'thinking' }, 'No prepared plan for today. Ranking live…')); maybePlan(); }
+          if (was) $('plan').replaceChildren(h('div', { class: 'thinking' }, 'No prepared plan for today. Ranking live…'));
+          maybePlan();
           return;
         }
         const d = snap.data() || {};
@@ -2882,7 +2948,7 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
   const prepIncluded = (b) => st.prepSel[b.id] !== false;
   function prepBookable(b) {
     b = pv(b);
-    if ((b.status || 'proposed') !== 'proposed' || !prepIncluded(b) || prepPast(b)) return false;
+    if ((b.status || 'proposed') !== 'proposed' || b.eventId || !prepIncluded(b) || prepPast(b)) return false;   // "Book all" never touches a booked block
     const cf = prepConflicts(b); return !!cf && !cf.length && !!String(b.title || '').trim() && !NON_EN_RX.test(b.title);
   }
   // Event id from a create_event result, whatever its envelope.
@@ -2891,13 +2957,61 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     if (!p || typeof p !== 'object') return '';
     const ev = p.event || p; return String(ev.id || p.eventId || '');
   }
+  function eventLinkOf(p) {
+    if (typeof p === 'string') { try { p = JSON.parse(p); } catch (_) { return ''; } }
+    const ev = (p && (p.event || p)) || {}, l = String(ev.htmlLink || '');
+    return /^https:\/\//.test(l) ? l : '';
+  }
   // The game plan's booking path: one Focus event on Ilan's own calendar, busy, no guests, no notifications. R-27: English only.
   async function bookFocusEvent({ title, date, start, mins, description }) {
     const t = String(title || '').replace(FOCUS_RX, '').trim();
     if (!t || NON_EN_RX.test(t)) throw { code: 'not_english', message: 'The calendar title must be in English (R-27). Fix the title in the plan; nothing was booked.' };
     if (NON_EN_RX.test(description)) throw { code: 'not_english', message: 'The event description must be in English (R-27). Nothing was booked.' };
     const p = await call(S.CAL, 'create_event', { summary: ('Focus: ' + t).slice(0, 100), startTime: date + 'T' + start + ':00', endTime: plusMin(date, start, mins), timeZone: TZ, availability: 'AVAILABILITY_BUSY', notificationLevel: 'NONE', description });
-    return eventIdOf(p);
+    return { id: eventIdOf(p), link: eventLinkOf(p) };
+  }
+  // Move a block the morning brief (or Book all) already booked. Only events titled "Focus: …" are ever moved.
+  async function moveBooked(b, mv) {
+    const day = today(), start = mv.start, mins = Number(mv.mins) || 30;
+    if (!/^\d\d:\d\d$/.test(start || '')) { mv.msg = 'Pick a start time.'; mv.bad = true; renderPlan(); return; }
+    mv.busy = true; mv.bad = false; mv.msg = 'Checking your calendar…'; renderPlan();
+    try {
+      try { await mcp.invalidate(S.CAL, 'list_events'); } catch (_) {}
+      const p = await withTimeout(call(S.CAL, 'list_events', { startTime: day + 'T00:00:00', endTime: dayStr(1) + 'T00:00:00', orderBy: 'startTime', pageSize: 100 }), 15000);
+      const evs = (p.events || []).filter((e) => e.status !== 'cancelled');
+      const ev = evs.find((e) => e.id === b.eventId);
+      if (!ev) throw { code: 'not_found', message: 'This block’s event is not on today’s calendar any more, so nothing was moved. Check it in Google Calendar.' };
+      if (!FOCUS_RX.test(ev.summary || '')) throw { code: 'not_focus', message: 'The event is called “' + (ev.summary || 'untitled') + '”, not “Focus: …”, so it was not moved. Move it in Google Calendar.' };
+      const s = toMin(start), e = s + mins, past = s < toMin(hm(new Date()));
+      const clash = evs.filter((x) => x.id !== ev.id && isBusy(x) && x.eventType !== 'FOCUS_TIME' && busyOn(day, [x]).some(([a, z]) => a < e && z > s)).map((x) => x.summary || 'Busy');
+      if ((clash.length || past) && !mv.armed) {
+        mv.armed = true; mv.busy = false; mv.bad = true;
+        mv.msg = (past ? 'That start has already passed.' : 'Overlaps ' + clash[0].slice(0, 40) + (clash.length > 1 ? ' +' + (clash.length - 1) : '') + '.') + ' Click “Move anyway” to move it.';
+        renderPlan(); return;
+      }
+      await call(S.CAL, 'update_event', { eventId: ev.id, startTime: day + 'T' + start + ':00', endTime: plusMin(day, start, mins), notificationLevel: 'NONE' });
+    } catch (err) {
+      mv.busy = false; mv.bad = true; mv.armed = false;
+      mv.msg = err && (err.code === 'not_found' || err.code === 'not_focus') ? err.message : 'Not moved. ' + errText(err, 'Google Calendar');
+      renderPlan(); return;
+    }
+    st.prepLocal[b.id] = { ...(st.prepLocal[b.id] || {}), status: 'booked', eventId: b.eventId, start, durationMin: mins };
+    st.prepMove[b.id] = { open: false };
+    st.prepBook[b.id] = { state: 'ok', msg: 'Moved to ' + start + '–' + toHM(toMin(start) + mins) + ' on your calendar. No one was notified.' };
+    renderPlan(); mcp.invalidate(S.CAL).catch(() => {});
+    try { await savePrepared(); } catch (e2) { st.prepBook[b.id] = { state: 'warn', msg: 'Moved on your calendar, but the plan was not updated (' + dbErrText(e2) + ').', save: true }; renderPlan(); }
+  }
+  function moveCtl(b) {
+    const mv = st.prepMove[b.id] || (st.prepMove[b.id] = { open: false });
+    if (!mv.open) return h('button', { class: 'sm ghost', type: 'button', title: 'Change the time of this booked block on your calendar', onclick: () => { st.prepMove[b.id] = { open: true, start: b.start, mins: Number(b.durationMin) || 30 }; renderPlan(); } }, '⇅ Move');
+    const start = h('input', { type: 'time', step: 300, value: mv.start || '', disabled: !!mv.busy, 'aria-label': 'New start' });
+    start.addEventListener('change', () => { if (/^\d\d:\d\d$/.test(start.value)) { mv.start = start.value; mv.armed = false; mv.msg = ''; } });
+    const mins = Number(mv.mins) || 30;
+    const dur = h('select', { disabled: !!mv.busy, 'aria-label': 'New length' }, [...new Set([15, 30, 45, 60, 90, 120, mins])].sort((x, y) => x - y).map((m) => h('option', { value: m, selected: m === mins }, m + ' min')));
+    dur.addEventListener('change', () => { mv.mins = Number(dur.value); mv.armed = false; mv.msg = ''; });
+    const go = h('button', { class: 'sm pri', type: 'button', disabled: !!mv.busy, onclick: () => moveBooked(b, mv) }, mv.busy ? 'Moving…' : mv.armed ? 'Move anyway' : 'Move in calendar');
+    const cancel = h('button', { class: 'sm ghost', type: 'button', disabled: !!mv.busy, onclick: () => { st.prepMove[b.id] = { open: false }; renderPlan(); } }, 'Cancel');
+    return h('span', { class: 'mv' }, h('label', {}, 'Start ', start), h('label', {}, 'Length ', dur), go, cancel, mv.msg && h('span', { class: mv.bad ? 'pill warn' : 'hint', role: 'status' }, mv.msg));
   }
   function prepDesc(b) {
     const links = (Array.isArray(b.links) ? b.links : []).filter((l) => l && /^https?:\/\//.test(l.url || '')).map((l) => (l.label && !NON_EN_RX.test(l.label) ? l.label + ': ' : '') + l.url);
@@ -2922,15 +3036,15 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     for (const b0 of list) {
       const b = pv(b0), mins = Number(b.durationMin) || 30;
       st.prepBook[b.id] = { state: 'pending', msg: 'Booking…' }; renderPlan();
-      let id;
-      try { id = await bookFocusEvent({ title: b.title, date: day, start: b.start, mins, description: prepDesc(b) }); }
+      let id, link = '';
+      try { ({ id, link } = await bookFocusEvent({ title: b.title, date: day, start: b.start, mins, description: prepDesc(b) })); }
       catch (e) {
         bad++;
         st.prepBook[b.id] = { state: 'err', msg: e && e.code === 'not_english' ? e.message : 'Not booked. ' + errText(e, 'Google Calendar') + (!e || !e.code || AMBIG.includes(e.code) ? ' It may have been created anyway: check your calendar before retrying.' : '') };
         renderPlan(); continue;
       }
       ok++;
-      st.prepLocal[b.id] = { status: 'booked', eventId: id || null, start: b.start, durationMin: mins };
+      st.prepLocal[b.id] = { status: 'booked', eventId: id || null, start: b.start, durationMin: mins, ...(link ? { eventLink: link } : {}) };
       st.prepBook[b.id] = { state: 'ok', msg: `Booked ${b.start}–${toHM(toMin(b.start) + mins)}.` };
       try { await savePrepared(); }
       catch (e) { st.prepBook[b.id] = { state: 'warn', msg: 'Booked on your calendar, but the plan was not updated (' + dbErrText(e) + ').', save: true }; }
@@ -2956,10 +3070,11 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     const failed = blocks.filter((b) => (st.prepBook[b.id] || {}).state === 'err' && prepBookable(b));
     const all = h('button', { class: 'sm pri', type: 'button', disabled: !ready.length || prepBooking || !mcp || !canWrite, title: 'Books every included, unbooked block that fits a free slot' }, prepBooking ? 'Booking…' : '📅 סגור הכל ביומן (' + ready.length + ')');
     all.onclick = () => bookPrepared(ready);
-    const why = !mcp ? 'Connect Google Calendar to book.' : !canWrite ? 'Only the plan’s owner can book from it.' : !st.events[0] ? 'Reading your calendar…' : ready.length ? 'Busy, on your calendar only, no guests, no notifications.' : 'Nothing left to book: blocks are booked, excluded, past, or overlap a meeting.';
+    const calNote = liveOff ? 'Google Calendar is not available in this view, so booking and moving are off. Booked blocks are already on your calendar.' : !mcp ? 'Connecting to Google Calendar…' : st.late.cal && !st.events[0] ? 'Your calendar did not load, so free time is unknown.' : !st.events[0] ? 'Reading your calendar…' : '';
+    const why = calNote || (!canWrite ? 'Only the plan’s owner can book from it.' : ready.length ? 'Books only the blocks still proposed. Busy, on your calendar only, no guests, no notifications.' : 'Nothing left to book: the rest are booked, excluded, past, or overlap a meeting.');
     let k = 0;
     $('plan').replaceChildren(
-      h('div', { class: 'pbar' }, all, failed.length > 1 && h('button', { class: 'sm', type: 'button', disabled: prepBooking, onclick: () => bookPrepared(failed) }, 'Retry failed (' + failed.length + ')'), h('span', { class: 'hint' }, why)),
+      h('div', { class: 'pbar' }, (ready.length || blocks.some((b) => (b.status || 'proposed') === 'proposed' && !b.eventId)) ? all : null, failed.length > 1 && h('button', { class: 'sm', type: 'button', disabled: prepBooking, onclick: () => bookPrepared(failed) }, 'Retry failed (' + failed.length + ')'), h('span', { class: 'hint' }, why)),
       doc.context && h('p', { class: 'pctx', dir: 'auto' }, String(doc.context)),
       doc.calendarNote && h('p', { class: 'pctx', dir: 'auto' }, '🗓️ ' + String(doc.calendarNote)),
       h('div', { class: 'steps' }, blocks.map((b) => {
@@ -2968,7 +3083,8 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
         const tier = ['must', 'should', 'could'][Math.max(1, Math.min(3, Number(b.priority) || 2)) - 1];
         const proposed = status === 'proposed' && !isBooked, inc = prepIncluded(b);
         const cf = proposed ? prepConflicts(b) : [], past = proposed && prepPast(b), bk = st.prepBook[b.id];
-        const editable = proposed && canWrite && !prepBooking;
+        const editable = proposed && canWrite && !prepBooking && !!mcp;
+        const canMove = isBooked && !!b.eventId && canWrite && !!mcp && status === 'booked';
         const start = h('input', { type: 'time', step: 300, value: b.start || '', disabled: !editable, 'aria-label': 'Start' });
         start.addEventListener('change', () => { if (/^\d\d:\d\d$/.test(start.value)) { st.prepEdit[b.id] = { ...(st.prepEdit[b.id] || {}), start: start.value }; renderPlan(); } });
         const dur = h('select', { disabled: !editable, 'aria-label': 'Length' }, [...new Set([15, 30, 45, 60, 90, 120, mins])].sort((x, y) => x - y).map((m) => h('option', { value: m, selected: m === mins }, m + ' min')));
@@ -2978,18 +3094,191 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
         const retry = bk && bk.state === 'err' && proposed && h('button', { class: 'sm', type: 'button', disabled: prepBooking || !prepBookable(b), onclick: () => bookPrepared([b]) }, 'Retry');
         const resave = bk && bk.save && h('button', { class: 'sm', type: 'button', onclick: async () => { try { await savePrepared(); st.prepBook[b.id] = { state: 'ok', msg: 'Booked, and saved in the plan.' }; } catch (e) { st.prepBook[b.id] = { ...bk, msg: 'Still not saved in the plan (' + dbErrText(e) + ').' }; } renderPlan(); } }, 'Save again');
         return h('div', { class: 'step ' + tier + (status === 'done' || status === 'skipped' ? ' acted' : '') + (proposed && !inc ? ' off' : '') },
-          h('span', { class: 'n' }, isBooked || status === 'done' ? '✓' : status === 'skipped' ? '–' : String(++k)),
+          h('span', { class: 'n', style: isBooked ? 'background:var(--ok-soft);color:var(--ok)' : null }, isBooked || status === 'done' ? '✓' : status === 'skipped' ? '–' : String(++k)),
           h('div', { class: 'body' },
             h('div', { class: 'top' }, h('span', { class: 'slot' }, end ? b.start + '–' + end : 'no time'), h('b', { dir: 'auto' }, focusTitle(b)),
               b.kind && h('span', { class: 'pill idle' }, b.kind), isBooked && h('span', { class: 'pill ok' }, 'booked'), status === 'done' && h('span', { class: 'pill ok' }, 'done'), status === 'skipped' && h('span', { class: 'pill idle' }, 'skipped')),
             b.why && h('p', { dir: 'auto' }, String(b.why)),
-            Array.isArray(b.links) && b.links.length > 0 && h('div', { class: 'links' }, b.links.filter((l) => l && /^https?:\/\//.test(l.url || '')).slice(0, 6).map((l) => h('a', { class: 'btnl', href: l.url, target: '_blank', rel: 'noopener', dir: 'auto' }, (l.label || 'Open') + ' ↗'))),
+            ((Array.isArray(b.links) && b.links.length > 0) || (isBooked && httpsUrl(b.eventLink))) && h('div', { class: 'links' }, isBooked && httpsUrl(b.eventLink) && h('a', { class: 'btnl', href: b.eventLink, target: '_blank', rel: 'noopener', style: 'border-color:color-mix(in srgb,var(--ok) 45%,var(--line))' }, '✓ Open in calendar ↗'), (Array.isArray(b.links) ? b.links : []).filter((l) => l && /^https?:\/\//.test(l.url || '')).slice(0, 6).map((l) => h('a', { class: 'btnl', href: l.url, target: '_blank', rel: 'noopener', dir: 'auto' }, (l.label || 'Open') + ' ↗'))),
             proposed && h('div', { class: 'edit' }, h('label', {}, cb, 'Include'), h('label', {}, 'Start', start), h('label', {}, 'Length', dur),
-              past ? h('span', { class: 'pill warn' }, 'start passed: move it later') : cf === null ? h('span', { class: 'hint' }, 'checking calendar…') : cf.length ? h('span', { class: 'pill crit', title: cf.join(', ') }, '⚠ overlaps ' + cf[0].slice(0, 40) + (cf.length > 1 ? ' +' + (cf.length - 1) : '')) : h('span', { class: 'pill ok' }, 'free'),
+              past ? h('span', { class: 'pill warn' }, 'start passed: move it later') : cf === null ? h('span', { class: 'hint' }, liveOff || (st.late.cal && !st.events[0]) ? 'calendar unavailable' : 'checking calendar…') : cf.length ? h('span', { class: 'pill crit', title: cf.join(', ') }, '⚠ overlaps ' + cf[0].slice(0, 40) + (cf.length > 1 ? ' +' + (cf.length - 1) : '')) : h('span', { class: 'pill ok' }, 'free'),
               NON_EN_RX.test(b.title || '') && h('span', { class: 'pill crit' }, 'title not English (R-27)')),
+            canMove && h('div', { class: 'mv' }, moveCtl(b)),
             bk && h('div', { class: 'bk ' + ({ ok: 'ok', err: 'bad', warn: 'warn' }[bk.state] || ''), role: 'status' }, bk.msg, retry, resave)));
       })));
   }
+
+  // ---- ☀ Morning brief: today/<YYYY-MM-DD> in the page's db, written by the morning brief agent ----
+  // It needs no connector to show, so it is what a phone (or any view without connectors) always has.
+  // Contract: docs/command-center-today-contract.md. The page writes only `handled`.
+  const BRIEF_TRIGGER = 'trig_01Esk6zwQiY1f313Gci4ZPD9';
+  st.today = { state: 'none', doc: null }; st.wOut = {}; st.wText = {}; st.wArm = {};
+  let todayUnsub = null, todayDay = '', briefTab = 'w';
+  try { const t = localStorage.getItem('cc-brief-tab'); if (['w', 'x', 'f'].includes(t)) briefTab = t; } catch (_) {}
+  const httpsUrl = (u) => /^https:\/\//.test(String(u || '')) ? String(u) : '';
+  function watchToday() {
+    if (!db) return;
+    const day = today(); if (todayUnsub && todayDay === day) return;
+    if (todayUnsub) { try { todayUnsub(); } catch (_) {} todayUnsub = null; }
+    todayDay = day; st.today = { state: 'loading', doc: null }; st.wOut = {}; st.wText = {}; st.wArm = {};
+    renderBrief();
+    try {
+      todayUnsub = db.doc('today/' + day).onSnapshot((snap) => {
+        if (todayDay !== day) return;
+        if (!snap.exists) { if (snap.metadata && snap.metadata.fromCache) return; st.today = { state: 'missing', doc: null }; renderBrief(); return; }
+        st.today = { state: 'ready', doc: snap.data() || {} };
+        if (!$('brief').contains(document.activeElement)) renderBrief();
+        queueMicrotask(renderStats);
+      }, () => { if (todayDay === day && !st.today.doc) { st.today = { state: 'error', doc: null }; renderBrief(); } });
+    } catch (_) { st.today = { state: 'error', doc: null }; renderBrief(); }
+  }
+  const handledOf = (id) => ((st.today.doc || {}).handled || {})[id];
+  async function setHandled(id, action) {
+    const doc = st.today.doc; if (!db || !doc) throw { message: 'The brief is not loaded.' };
+    const handled = { ...(doc.handled || {}), [id]: { action, at: new Date().toISOString() } };
+    doc.handled = handled;
+    await db.doc('today/' + todayDay).update({ handled });
+  }
+  async function copyText(text, btn) {
+    try { await navigator.clipboard.writeText(text); btn.textContent = '✓ Copied'; setTimeout(() => { btn.textContent = '⧉ Copy'; }, 1800); }
+    catch (_) { const ta = btn.closest('.wrow') && btn.closest('.wrow').querySelector('textarea'); if (ta) { ta.focus(); ta.select(); } toast('Copy was blocked here: the text is selected, copy it from there.'); }
+  }
+  function briefNote(id, msg, ok) { st.wOut[id] = { msg, ok }; const el = document.querySelector('[data-wout="' + id + '"]'); if (el) { el.className = 'out ' + (ok === true ? 'ok' : ok === false ? 'bad' : ''); el.textContent = msg; } }
+  async function finishW(w, action, msg) {
+    try { await setHandled(w.id, action); toast(msg); }
+    catch (e) { toast(msg.replace(/\.$/, '') + ', but it was not saved in the brief (' + dbErrText(e) + ').'); }
+    renderBrief(); queueMicrotask(renderStats);
+  }
+  function waitingRow(w) {
+    const done = handledOf(w.id);
+    const label = { sent: 'sent', slack_draft: 'Slack draft saved', gmail_draft: 'Gmail draft saved', approved: 'approved', declined: 'declined', done: 'done' };
+    if (done) return h('div', { class: 'row wrow handled' }, h('span', { class: 'mark ok' }), h('span', { dir: 'auto' }, (w.who || '') + ' · ' + (label[done.action] || 'handled')));
+    const canWrite = planOwner !== false && !!db, live = !!mcp;
+    const ext = !!w.external, slack = w.channel === 'slack', tgt = w.target || {};
+    const row = h('div', { class: 'row wrow' });
+    const ta = h('textarea', { class: 'sug', dir: 'auto', 'aria-label': 'Suggested reply to ' + (w.who || '') });
+    ta.value = st.wText[w.id] != null ? st.wText[w.id] : String(w.suggestion || '');
+    ta.addEventListener('input', () => { st.wText[w.id] = ta.value; });
+    const out = h('div', { class: 'out', role: 'status', 'data-wout': w.id });
+    if (st.wOut[w.id]) { out.textContent = st.wOut[w.id].msg; out.className = 'out ' + (st.wOut[w.id].ok === true ? 'ok' : st.wOut[w.id].ok === false ? 'bad' : ''); }
+    const link = httpsUrl(w.link);
+    const btns = [];
+    if (w.isDecision) {
+      btns.push(h('span', { class: 'hint' }, 'Your decision. Nothing is sent from here.'));
+      if (canWrite) btns.push(h('button', { class: 'sm pri', type: 'button', onclick: () => finishW(w, 'approved', 'Marked approved. Nothing was sent.') }, '✓ Approve'),
+        h('button', { class: 'sm', type: 'button', onclick: () => finishW(w, 'declined', 'Marked declined. Nothing was sent.') }, '✕ No'));
+    } else {
+      const copy = h('button', { class: 'sm', type: 'button' }, '⧉ Copy'); copy.onclick = () => copyText(ta.value, copy);
+      if (live && canWrite && !slack && tgt.gmail) {
+        const g = tgt.gmail, go = h('button', { class: 'sm pri', type: 'button' }, 'Save Gmail draft');
+        go.onclick = async () => {
+          const body = ta.value.trim(); if (!body) { briefNote(w.id, 'The reply is empty.', false); return; }
+          const to = splitEmails((g.to || []).join(',')), cc = splitEmails((g.cc || []).join(',')).filter((x) => !to.includes(x) && !/yuvalap@monday\.com/i.test(x));
+          if (!to.length) { briefNote(w.id, 'The brief has no recipient for this email. Reply from Gmail.', false); return; }
+          go.disabled = true; briefNote(w.id, 'Saving…');
+          try { await call(S.GM, 'create_draft', { to, cc: cc.length ? cc : undefined, subject: String(g.subject || ''), body, replyToMessageId: g.replyToMessageId || undefined }); await finishW(w, 'gmail_draft', 'Saved to Gmail Drafts. Nothing was sent.'); }
+          catch (e) { go.disabled = false; briefNote(w.id, errText(e, 'Gmail'), false); }
+        };
+        btns.push(go);
+      } else if (live && canWrite && slack && tgt.slack && tgt.slack.channel_id) {
+        const s = tgt.slack, dest = { channel_id: s.channel_id, ...(s.thread_ts ? { thread_ts: s.thread_ts } : {}) };
+        const dmNoThread = /^D/.test(s.channel_id) && !s.thread_ts;   // DM targets are user ids, never a DM channel id
+        if (dmNoThread) btns.push(h('span', { class: 'hint' }, 'This DM has no user id in the brief: copy the reply and send it from Slack.'));
+        else {
+          const draft = h('button', { class: 'sm' + (ext ? ' pri' : ''), type: 'button' }, 'Save Slack draft');
+          draft.onclick = async () => {
+            const msg = ta.value.trim(); if (!msg) { briefNote(w.id, 'The reply is empty.', false); return; }
+            draft.disabled = true; briefNote(w.id, 'Saving…');
+            try { await call(S.SL, 'slack_send_message_draft', { ...dest, message: msg }); await finishW(w, 'slack_draft', 'Saved as a Slack draft. Nothing was sent.'); }
+            catch (e) { draft.disabled = false; briefNote(w.id, /attached_draft_exists/.test((e && e.message) || '') ? 'You already have an unsent draft there in Slack. Send or delete it first.' : errText(e, 'Slack'), false); }
+          };
+          if (ext) btns.push(draft, h('span', { class: 'hint' }, 'Draft only: people outside monday.com are in this conversation.'));
+          else {
+            const armed = !!st.wArm[w.id];
+            const send = h('button', { class: 'sm pri', type: 'button' }, armed ? 'Send to ' + (w.who || 'them').split(/[(,]/)[0].trim() + '?' : 'Send');
+            send.onclick = async () => {
+              const msg = ta.value.trim(); if (!msg) { briefNote(w.id, 'The reply is empty.', false); return; }
+              if (!st.wArm[w.id]) { st.wArm[w.id] = true; send.textContent = 'Send to ' + (w.who || 'them').split(/[(,]/)[0].trim() + '?'; briefNote(w.id, 'This sends now, as you. Click again to send.'); return; }
+              send.disabled = true; briefNote(w.id, 'Sending…');
+              try { await call(S.SL, 'slack_send_message', { ...dest, message: msg }); st.wArm[w.id] = false; await finishW(w, 'sent', 'Sent in Slack.'); }
+              catch (e) { send.disabled = false; st.wArm[w.id] = false; send.textContent = 'Send'; briefNote(w.id, errText(e, 'Slack'), false); }
+            };
+            btns.push(send, draft);
+          }
+        }
+      }
+      btns.push(copy);
+      if (sample) {
+        const instr = h('input', { type: 'text', dir: 'auto', placeholder: 'הנחיה, למשל: קצר יותר / תשאל על ה-PO', 'aria-label': 'Instruction for Claude', style: 'flex:1;min-width:160px' });
+        const rw = h('button', { class: 'sm spark', type: 'button' }, '✦ Rewrite');
+        rw.onclick = async () => {
+          const ins = instr.value.trim(); if (!ins) { instr.focus(); return; }
+          rw.disabled = true; rw.textContent = '✦ Writing…';
+          try {
+            await sample('Rewrite this reply that Ilan Manassen (Senior Communications Manager, monday.com) will send to ' + (w.who || 'someone') + (ext ? ' (outside monday.com: no internal considerations, never mention reserve duty)' : '') + '. Follow his instruction. Keep the reply\'s language, keep the short how-are-you opening, never invent facts, dates or numbers (keep [Ilan: …] placeholders), never cc or mention Yuval, and in Hebrew write מאנדיי. Reply with the new text only.\n\nWHAT THEY ASKED: ' + (w.ask || '') + '\n\nINSTRUCTION: ' + ins + '\n\nCURRENT REPLY:\n' + ta.value,
+              { cache: false, onText: ({ text }) => { ta.value = text; st.wText[w.id] = text; } });
+          } catch (e) { briefNote(w.id, e.code === 'not_granted' ? 'Claude access was not allowed for this page.' : 'Could not rewrite (' + (e.code || 'error') + ').', false); }
+          rw.disabled = false; rw.textContent = '✦ Rewrite';
+        };
+        btns.push(h('span', { class: 'line', style: 'flex:1 1 100%' }, instr, rw));
+      }
+    }
+    if (link) btns.push(h('a', { class: 'btnl', href: link, target: '_blank', rel: 'noopener' }, 'Open ↗'));
+    if (canWrite && !w.isDecision) btns.push(h('button', { class: 'sm ghost', type: 'button', onclick: () => finishW(w, 'done', 'Marked done in the brief.') }, '✓ Done'));
+    const pills = [h('span', { class: 'pill idle' }, slack ? 'Slack' : 'Email'), ext && h('span', { class: 'pill warn' }, 'external'), w.isDecision && h('span', { class: 'pill crit' }, 'decision'), w.bucket === 'must' && !w.isDecision && h('span', { class: 'pill crit' }, 'must')];
+    row.append(
+      h('div', { class: 'rh' }, h('span', { class: 'mark ' + (w.bucket === 'must' ? 'crit' : w.bucket === 'should' ? 'warn' : 'acc') }),
+        h('span', { class: 't', dir: 'auto' }, w.who || 'Someone', ...pills), h('span', { class: 'r' }, w.since || ''),
+        h('span', { class: 'd ask', dir: 'auto' }, w.ask || '')),
+      !w.isDecision && ta, h('div', { class: 'line' }, btns), out);
+    return row;
+  }
+  function renderBrief() {
+    const sec = $('sec-brief'), box = $('brief'); if (!sec) return;
+    const doc = st.today.doc, stt = st.today.state;
+    $('br-refresh').hidden = !mcp || planOwner === false;
+    if (!doc) {
+      // Hidden while live data is on its way; shown with a clear reason when it is the only thing this view can have.
+      const show = liveOff || stt === 'missing' || stt === 'error' || dbMissing;
+      sec.hidden = !show; if (!show) return;
+      $('br-meta').textContent = '';
+      box.replaceChildren(h('div', { class: 'unav' }, dbMissing ? 'The morning brief is stored with this page, and this view could not open it. Sign in to claude.ai and reload.'
+        : stt === 'loading' || stt === 'none' ? 'Reading this morning’s brief…' : stt === 'error' ? 'Could not read this morning’s brief.' : 'No morning brief for today yet. It is written each morning; ↻ Rebuild brief runs it now.'));
+      return;
+    }
+    sec.hidden = false;
+    const gen = doc.generatedAt ? (/^\d\d:\d\d$/.test(doc.generatedAt) ? doc.generatedAt : !isNaN(Date.parse(doc.generatedAt)) ? hm(new Date(doc.generatedAt)) : '') : '';
+    const waiting = (Array.isArray(doc.waiting) ? doc.waiting : []).filter((w) => w && w.id).sort((a, b) => (Number(b.score) || 0) - (Number(a.score) || 0));
+    const decisions = (Array.isArray(doc.decisions) ? doc.decisions : []).filter((d) => d && d.title);
+    const fus = (Array.isArray(doc.followups) ? doc.followups : []).filter((f) => f && (f.who || f.what));
+    const openW = waiting.filter((w) => !handledOf(w.id));
+    $('br-meta').textContent = (gen ? 'Updated ' + gen : 'Today') + ' · ' + openW.length + ' waiting on you';
+    const top = (Array.isArray(doc.top3) ? doc.top3 : []).filter((t) => t && t.title).slice(0, 3);
+    const tabs = [['w', 'Waiting on you', openW.length], ['x', 'Decisions', decisions.length], ['f', 'You’re waiting on', fus.length]];
+    const body = briefTab === 'x'
+      ? (decisions.length ? h('div', { class: 'list' }, decisions.map((d) => h('div', { class: 'row' }, h('div', { class: 'rh' }, h('span', { class: 'mark warn' }),
+          h('span', { class: 't', dir: 'auto' }, httpsUrl(d.link) ? h('a', { href: d.link, target: '_blank', rel: 'noopener' }, d.title) : d.title),
+          d.recommendation && h('span', { class: 'd', dir: 'auto' }, '→ ' + d.recommendation))))) : h('div', { class: 'empty' }, 'No decision waiting on you in the brief.'))
+      : briefTab === 'f'
+      ? (fus.length ? h('div', { class: 'list' }, fus.map((f) => h('div', { class: 'row' }, h('div', { class: 'rh' }, h('span', { class: 'mark acc' }),
+          h('span', { class: 't', dir: 'auto' }, httpsUrl(f.link) ? h('a', { href: f.link, target: '_blank', rel: 'noopener' }, f.who || 'Someone') : (f.who || 'Someone')),
+          h('span', { class: 'r' }, f.since || ''), h('span', { class: 'd', dir: 'auto' }, f.what || '', httpsUrl(f.draftLink) ? h('span', {}, ' · ', h('a', { href: f.draftLink, target: '_blank', rel: 'noopener' }, 'draft ↗')) : null))))) : h('div', { class: 'empty' }, 'You are not waiting on anyone in the brief.'))
+      : (waiting.length ? h('div', { class: 'list' }, openW.concat(waiting.filter((w) => handledOf(w.id))).map(waitingRow)) : h('div', { class: 'empty' }, 'No one is waiting on you in the brief.'));
+    box.replaceChildren(
+      doc.context && h('p', { class: 'bctx', dir: 'auto' }, String(doc.context)),
+      top.length > 0 && h('h3', {}, 'Top 3 today'),
+      top.length > 0 && h('ol', { class: 'top3' }, top.map((t) => h('li', { dir: NON_EN_RX.test(String(t.title || '').slice(0, 12)) ? 'rtl' : 'ltr' },
+        h('b', { dir: 'auto' }, httpsUrl(t.link) ? h('a', { href: t.link, target: '_blank', rel: 'noopener' }, t.title) : t.title),
+        t.why && h('span', { dir: 'auto' }, t.why), t.action && h('span', { dir: 'auto' }, '→ ' + t.action)))),
+      h('div', { class: 'tabs', role: 'tablist', style: 'margin-top:10px;border-top:1px solid var(--line)' }, tabs.map(([k, l, n]) => h('button', { class: 'tab', role: 'tab', type: 'button', 'aria-selected': String(briefTab === k), onclick: () => { briefTab = k; try { localStorage.setItem('cc-brief-tab', k); } catch (_) {} renderBrief(); } }, l, h('span', { class: 'n' }, n)))),
+      body);
+  }
+  $('br-refresh').addEventListener('click', async (ev) => {
+    const b = ev.currentTarget; if (!mcp) return;
+    b.disabled = true; b.textContent = 'Starting…';
+    try { await call(S.CCR, 'fire_trigger', { trigger_id: BRIEF_TRIGGER }); toast('The morning brief is running. This panel updates by itself when it is done.'); b.textContent = '✓ Running'; }
+    catch (e) { toast('Could not start the brief: ' + errText(e, 'Claude Code Remote')); b.disabled = false; b.textContent = '↻ Rebuild brief'; }
+  });
 
   // ---- Boot ----
   try { const t = localStorage.getItem('cc-tab'); if (GROUPS.some((g) => g.key === t)) st.tab = t; } catch (_) {}
@@ -2999,8 +3288,9 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     const g = H < 5 ? 'Late night' : H < 12 ? 'Good morning' : H < 17 ? 'Good afternoon' : 'Good evening';
     $('hello').replaceChildren(g + ', ', h('em', {}, 'Ilan'));
     $('sub').textContent = fmt(new Date(), { weekday: 'long', day: 'numeric', month: 'long' }) + ' · ' + hm(new Date()) + ' Tel Aviv';
-    renderDayline(); renderCheckins(); wakeSnoozed(); renderLondon();
+    renderDayline(); renderCheckins(); wakeSnoozed();
     if (db && prepDay !== today()) watchPrepared(); else if (prepDoc() && !$('plan').contains(document.activeElement)) renderPlan();   // past-start items stop being bookable
+    if (db && todayDay !== today()) watchToday();
   };
   tick(); setInterval(tick, 30000);
 
@@ -3017,17 +3307,45 @@ a.btnl:hover{background:var(--c-soft,var(--sunk));border-color:color-mix(in srgb
     ph.append(btn);
   });
 
+  // The shell above is already on screen. Each capability is asked for on its own, and nothing waits for another:
+  // the page's own data (brief + plan) can show while the connectors are still answering, or when they never do.
+  function offline(why) {
+    liveOff = true;
+    const msg = 'Not available in this view.';
+    for (const [id, what] of [['tasks', 'Tasks come from monday'], ['requests', 'Requests come from monday'], ['ledger', 'The ledger comes from monday'], ['inbox', 'The inbox comes from Gmail'], ['slack', 'Slack messages come from Slack'], ['day', 'Meetings come from Google Calendar'], ['prep', 'Meeting prep comes from Google Calendar'], ['agents', 'Agents come from Claude Code Remote']]) {
+      const el = $(id); if (el) el.replaceChildren(h('div', { class: 'unav' }, what + '. ' + msg));
+    }
+    ['tk-tabs', 'rq-tabs', 'led-tabs', 'sl-tabs'].forEach((id) => $(id).replaceChildren());
+    $('new-block').hidden = true; $('dl-title').textContent = 'Your day · calendar not available here';
+    $('stats').hidden = true;   // live counters have nothing to count here; the brief shows its own count
+    ['mon', 'gm', 'sl', 'cal', 'ag'].forEach((k) => setSrc(k, 'idle', msg));
+    const n = $('notice'); n.hidden = false;
+    n.replaceChildren(h('b', {}, 'Live sources unavailable.'), h('span', {}, why + ' monday, Gmail, Google Calendar, Slack and Agents are not loading here. The morning brief and today’s plan below come from the page’s own data.'));
+    maybeIdeas(); maybePlan(); renderBrief(); renderStats(); if (prepDoc()) renderPlan();
+  }
   (async () => {
     const cl = window.claude;
-    const offline = (msg) => { for (const id of ['tasks', 'inbox', 'slack', 'day', 'agents', 'ledger', 'prep']) $(id).replaceChildren(h('div', { class: 'empty' }, msg)); $('ideas').replaceChildren(h('div', { class: 'thinking' }, msg)); ['mon', 'gm', 'sl', 'cal', 'ag'].forEach((k) => setSrc(k, 'idle', msg)); };
-    if (!cl || !cl.use) { offline('Open this page in Claude to load your live data.'); return; }
-    Promise.all([cl.use('db'), cl.use('user')]).then(async ([d, u]) => {
+    if (!cl || !cl.use) { dbMissing = true; sampleReady = true; offline('This copy of the page is not open in Claude.'); return; }
+    const settle = (p) => Promise.resolve(p).catch(() => null);
+    settle(cl.use('db')).then((d) => {
+      db = d;
+      if (db) { watchPrepared(); watchToday(); }
+      else { dbMissing = true; st.prep = { state: 'error', doc: null }; renderBrief(); maybePlan(); }
+    });
+    settle(cl.use('user')).then(async (u) => {
       try { planOwner = u ? await u.isOwner() : null; } catch (_) { planOwner = null; }
-      db = d; if (db) watchPrepared();
-    }).catch(() => {});
-    [mcp, sample] = await Promise.all([cl.use('mcp'), cl.use('sample')]);
-    if (!mcp) { offline('Live connectors are not available in this view. Open it in claude.ai while signed in.'); return; }
-    startWatches(); loadSubMeta();
+      if (prepDoc()) renderPlan(); renderBrief();
+    });
+    settle(cl.use('sample')).then((s) => {
+      sample = s; sampleReady = true;
+      // Claude's heavy calls (next moves, triage, ranking) start only now, and only after the data has rendered.
+      maybeIdeas(); maybeTriage(); maybeSlTriage(); renderBrief();
+    });
+    mcp = await settle(cl.use('mcp'));
+    if (!mcp) { offline('This view has no connector access (for example the phone app, or connectors not allowed for this page).'); return; }
+    startWatches(); loadSubMeta(); renderBrief();
   })();
 })();
 </script>
+
+</body></html>
