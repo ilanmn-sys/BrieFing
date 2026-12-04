@@ -668,7 +668,22 @@
    "summary": "Same vox-pop as his 29.11 IG reel; tags @mondaydotcom. Found late.",
    "likes": 8,
    "comments": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rz_YGttVPZI",
+   "creator": "Luke Made It",
+   "platform": "YouTube",
+   "type": "video (sponsored mid-roll)",
+   "date": "2026-12-04",
+   "summary": "Vlog 'My Realistic Life As a Software Engineer Living Alone In My 20s' with monday AI Agents segment (05:50) and monday.com UTM link (utm_source=elevate, integration-luke) in description.",
+   "likes": 264,
+   "comments": 61,
+   "views": 1560,
+   "adLabel": "is_sponsored=true (Bright Data); UTM link in description",
+   "source": "Bright Data YouTube posts + RSS",
+   "reportedOn": "2026-12-04",
+   "dryRun": false
   }
  ],
- "lastRun": "2026-12-01T17:15Z (live). IG posts dataset sd_mx4xlvsid1nlmscwl (url, no date filter, 11 London+Luke profiles, 87 posts, 1 dead_page post): no new matches (Hila 30.11 reel = Insta360 sponsorship). TikTok sd_mx4xse7f14ymvb6z5s ready after ~8 min (6 profiles, 48 posts): 2 late Amichai finds (27.11, 29.11). X Charlie: no matches. YouTube RSS 5 channels: no matches. Luke Made It P_0nwqPGeWo not in RSS (not public): not written. Creator Buzz: 1 message (London drafts for review, no published posts). SERP 22 queries, 5 failed, no new finds (FB cross-posts of Amichai added as crossPosts). Sprout: 1 new (Hila comment mention, not a story). CRM: Amichai Latest Post + Deliverables. Total 41 (NYC 34 / London 7), 37 in Nov."
+ "lastRun": "2026-12-04T16:55Z (live). IG posts sd_mx97xmg91tquudh57v (url, 11 London+Luke profiles, window 28.11-05.12; Luke + Beatrice dead_page = no public posts in window): matches only Amichai 29.11 (already found) and Charlie CyberMonday (weekday, not a find). TikTok sd_mx97xmnnd94adchok ready (6 profiles, 40 posts): only Amichai 29.11 (already found). X Charlie sd_mx97xn5d1z705bj76d: none. YouTube dataset sd_mx97xmwc1ckqfjrszm (Luke, Metaverse Guy; Charlie/Moddy/Tunde dead_page) + RSS 5 channels: 1 new find Luke rz_YGttVPZI (live 04.12 14:59Z, sponsored). Creator Buzz: drafts review only, no published posts. SERP 22 queries (about half flaky/empty), no new finds. Sprout: 1 new (Hila IG story mention 04.12). CRM: Luke Latest Post + Deliverables; Hila Deliverables story-mention line. Total 42 (NYC 34 / London 7 / integration 1)."
 }
